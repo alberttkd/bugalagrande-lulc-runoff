@@ -1,0 +1,16 @@
+{
+  "umbral_area_km2": 5.0,
+  "buffer_m": 90.0,
+  "pend_max_grados": 15.0,
+  "hand_max_m": 15.0,
+  "umbral_area_principal_km2": 100.0,
+  "buffer_principal_m": 240.0,
+  "hand_max_principal_m": 20.0,
+  "pixeles_cauce": 14710,
+  "pixeles_corredor": 49816,
+  "agua_persistente_px": 2564,
+  "agua_persistente_en_corredor_pct": 85.3,
+  "agua_P1986_en_plausible_pct": 58.2,
+  "agua_P2001_en_plausible_pct": 39.6,
+  "agua_P2025_en_plausible_pct": 74.7
+}

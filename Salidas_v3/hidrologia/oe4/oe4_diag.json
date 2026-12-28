@@ -1,0 +1,52 @@
+{
+  "Tr": 100,
+  "F": 1.0516164799253036,
+  "umbral_dQ_mm": 5.0,
+  "coef_escorrentia_p75": 0.5804119433606554,
+  "areas_criticas_pct": {
+    "alta_2025": 19.383677922823196,
+    "aumento": 1.9316224042526149,
+    "alta_y_aumento": 6.352746039916085,
+    "disminucion": 15.449203830272948
+  },
+  "transiciones": {
+    "1986→2025": {
+      "pct_cuenca_que_cambia": 23.733823968024844,
+      "dV_total_hm3": -1.101599154137469,
+      "dV_ganancia_bosque_hm3": -1.8949352820997547,
+      "dV_perdida_bosque_hm3": 0.6577485249870102,
+      "dV_bruto_aumentos_hm3": 0.9665128453345488,
+      "dV_bruto_disminuciones_hm3": -2.0681119994720176,
+      "transicion_principal": "Pastos → Bosque"
+    },
+    "1986→2025arm": {
+      "pct_cuenca_que_cambia": 23.04519032439527,
+      "dV_total_hm3": -0.14740906894710776,
+      "dV_ganancia_bosque_hm3": -1.3102034094628336,
+      "dV_perdida_bosque_hm3": 1.15536485860743,
+      "dV_bruto_aumentos_hm3": 1.4009438701771608,
+      "dV_bruto_disminuciones_hm3": -1.5483529391242687,
+      "transicion_principal": "Pastos → Bosque"
+    },
+    "2025arm→2025": {
+      "pct_cuenca_que_cambia": 14.396495418547552,
+      "dV_total_hm3": -0.9541900851903613,
+      "dV_ganancia_bosque_hm3": -1.2679671369391945,
+      "dV_perdida_bosque_hm3": 0.17153819023306985,
+      "dV_bruto_aumentos_hm3": 0.4544240051969131,
+      "dV_bruto_disminuciones_hm3": -1.4086140903872744,
+      "transicion_principal": "Pastos → Bosque"
+    }
+  },
+  "pct_pixeles_que_cambian_entre_2025_y_2025arm": 14.396495418547554,
+  "pct_pixeles_que_cambian_1986_2025": 23.733823968024847,
+  "media_abs_dQ_mm": {
+    "1986→2025": 4.243308893615928,
+    "2025arm→2025 (ruido)": 2.6050818550658685
+  },
+  "nubes_rellenadas_pct": {
+    "1986": 4.4944923151656715,
+    "2025": 3.206450403150197,
+    "2025arm": 5.1529227288114905
+  }
+}

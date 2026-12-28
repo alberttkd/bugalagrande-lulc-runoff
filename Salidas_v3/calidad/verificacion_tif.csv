@@ -1,0 +1,26 @@
+﻿archivo,variante,tipo,epsg,filas,columnas,transformada,nodata,dtype,compresion,valores,pixeles_validos
+clasificacion\clas_P1986_svm_bruto_alt.tif,espectral,clases,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2 3 4 5 6,766088
+clasificacion\clas_P1986_svm_filtrado_alt.tif,espectral,clases,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2 3 4 5 6,766088
+clasificacion\confianza_P1986_svm_alt.tif,espectral,confianza,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,float32,LZW,0.056868359–1,766088
+clasificacion\cambios_filtro_P1986_svm_alt.tif,espectral,filtro,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2,766088
+clasificacion\clas_P1986_svm_bruto.tif,topo,clases,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2 3 4 5 6,766088
+clasificacion\clas_P1986_svm_filtrado.tif,topo,clases,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2 3 4 5 6,766088
+clasificacion\confianza_P1986_svm.tif,topo,confianza,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,float32,LZW,0.084010184–0.99999857,766088
+clasificacion\cambios_filtro_P1986_svm.tif,topo,filtro,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2,766088
+clasificacion\clas_P2001_svm_bruto_alt.tif,espectral,clases,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2 3 4 5 6,765337
+clasificacion\clas_P2001_svm_filtrado_alt.tif,espectral,clases,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2 3 4 5 6,765337
+clasificacion\confianza_P2001_svm_alt.tif,espectral,confianza,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,float32,LZW,0.02499708–0.99999988,765337
+clasificacion\cambios_filtro_P2001_svm_alt.tif,espectral,filtro,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2,765337
+clasificacion\clas_P2001_svm_bruto.tif,topo,clases,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2 3 4 5 6,765337
+clasificacion\clas_P2001_svm_filtrado.tif,topo,clases,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2 3 4 5 6,765337
+clasificacion\confianza_P2001_svm.tif,topo,confianza,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,float32,LZW,0.070672952–0.9999994,765337
+clasificacion\cambios_filtro_P2001_svm.tif,topo,filtro,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2,765337
+clasificacion\clas_P2025_svm_bruto_alt.tif,espectral,clases,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2 3 4 5 6,776375
+clasificacion\clas_P2025_svm_filtrado_alt.tif,espectral,clases,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2 3 4 5 6,776375
+clasificacion\confianza_P2025_svm_alt.tif,espectral,confianza,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,float32,LZW,0.01560514–0.99999923,776375
+clasificacion\cambios_filtro_P2025_svm_alt.tif,espectral,filtro,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2,776375
+clasificacion\clas_P2025_svm_bruto.tif,topo,clases,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2 3 4 5 6,776375
+clasificacion\clas_P2025_svm_filtrado.tif,topo,clases,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2 3 4 5 6,776375
+clasificacion\confianza_P2025_svm.tif,topo,confianza,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,float32,LZW,0.09659452–0.99993086,776375
+clasificacion\cambios_filtro_P2025_svm.tif,topo,filtro,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2,776375
+calidad\banderas_trayectoria.tif,,trayectoria,32618,1167,1620,30.0 0.0 369480.0 0.0 -30.0 466620.0,0,uint8,LZW,0 1 2 3 4,749638

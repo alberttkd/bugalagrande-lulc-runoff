@@ -1,0 +1,9 @@
+﻿trayectoria,ha,pct_cuenca
+Bosque → Pastos → Bosque,3176.28,4.75
+Pastos → Bosque → Pastos,778.32,1.16
+Bosque → Páramo → Bosque,387.9,0.58
+Bosque → Cultivo → Bosque,153.9,0.23
+Cultivo → Pastos → Cultivo,125.64,0.19
+Bosque → Agua → Bosque,112.5,0.17
+Páramo → Bosque → Páramo,28.44,0.04
+Pastos → Cultivo → Pastos,18.36,0.03

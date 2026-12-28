@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1740 975" font-family="Bahnschrift, Segoe UI, sans-serif">
+  <defs>
+    <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7470"/></marker>
+    <style>
+      .col{font-size:17px;font-weight:600;letter-spacing:2.5px;fill:#1f5b45}
+      .colsub{font-size:15px;fill:#6b7470}
+      .caja{fill:#ffffff;stroke:#c9d0cb;stroke-width:1.4}
+      .dato{fill:#f3f5f2;stroke:none}
+      .clave{fill:#1f5b45}
+      .t{font-size:19px;fill:#1b1f1d;font-weight:600}
+      .s{font-size:15px;fill:#4a524e}
+      .tb{font-size:19px;fill:#ffffff;font-weight:600}
+      .sb{font-size:15px;fill:#d9e7e0}
+      .fl{stroke:#6b7470;stroke-width:1.8;fill:none;marker-end:url(#fl)}
+      .fl2{stroke:#c8892b;stroke-width:1.8;fill:none;stroke-dasharray:6 5;marker-end:url(#fl)}
+    </style>
+  </defs>
+  <!-- encabezados de columna -->
+  <g>
+    <rect x="20" y="16" width="400" height="4" fill="#1f5b45"/><text x="20" y="48" class="col">OE1 · COBERTURA</text><text x="20" y="70" class="colsub">Mapas 1986 · 2001 · 2025</text>
+    <rect x="460" y="16" width="400" height="4" fill="#1f5b45"/><text x="460" y="48" class="col">OE2 · TRANSFORMACIONES</text><text x="460" y="70" class="colsub">Cambios y modelado espacio-temporal</text>
+    <rect x="900" y="16" width="400" height="4" fill="#1f6f8b"/><text x="900" y="48" class="col" style="fill:#1f6f8b">OE3 · ESCORRENTÍA</text><text x="900" y="70" class="colsub">SCS-CN en HEC-HMS, Tr 50 y 100 años</text>
+    <rect x="1340" y="16" width="380" height="4" fill="#d0673a"/><text x="1340" y="48" class="col" style="fill:#d0673a">OE4 · EFECTO</text><text x="1340" y="70" class="colsub">Cambio de cobertura → caudal</text>
+  </g>
+  <!-- OE1 -->
+  <rect class="dato" x="20" y="100" width="400" height="92" rx="8"/><text x="40" y="136" class="t">Landsat 5 TM · 7 ETM+ · 8/9 OLI</text><text x="40" y="162" class="s">Reflectancia de superficie, 30 m</text><text x="40" y="182" class="s">Ventanas multianuales por periodo</text>
+  <rect class="caja" x="20" y="228" width="400" height="92" rx="8"/><text x="40" y="264" class="t">Compuestos medoide</text><text x="40" y="290" class="s">Máscara de nubes, sombra y bruma</text><text x="40" y="310" class="s">Google Earth Engine</text>
+  <rect class="dato" x="20" y="356" width="190" height="92" rx="8"/><text x="36" y="392" class="t">Muestras</text><text x="36" y="416" class="s">Polígonos por sitio</text><text x="36" y="436" class="s">6 clases</text>
+  <rect class="dato" x="230" y="356" width="190" height="92" rx="8"/><text x="246" y="392" class="t">DEM GLO-30</text><text x="246" y="416" class="s">Altitud, pendiente</text><text x="246" y="436" class="s">Copernicus</text>
+  <rect class="caja" x="20" y="484" width="400" height="112" rx="8"/><text x="40" y="520" class="t">Clasificación SVM</text><text x="40" y="546" class="s">Variables espectrales + topográficas</text><text x="40" y="566" class="s">Validación cruzada por sitio con búfer</text><text x="40" y="586" class="s">RF armonizado como sensibilidad</text>
+  <rect class="clave" x="20" y="632" width="400" height="92" rx="8"/><text x="40" y="668" class="tb">Mapas LULC 1986 · 2001 · 2025</text><text x="40" y="694" class="sb">Base común de 66 825 ha</text><text x="40" y="714" class="sb">(píxeles sin nubes en todas las fechas)</text>
+  <rect class="caja" x="20" y="760" width="400" height="112" rx="8"/><text x="40" y="796" class="t">Concordancia independiente</text><text x="40" y="822" class="s">Hansen GFC · ESA WorldCover</text><text x="40" y="842" class="s">MapBiomas Colombia</text><text x="40" y="862" class="s">Bosque / no bosque</text>
+  <path class="fl" d="M220,192 V226"/><path class="fl" d="M220,320 V354"/><path class="fl" d="M115,448 V482"/><path class="fl" d="M325,448 V482"/><path class="fl" d="M220,596 V630"/><path class="fl" d="M220,724 V758"/>
+  <!-- OE2 -->
+  <rect class="caja" x="460" y="228" width="400" height="132" rx="8"/><text x="480" y="264" class="t">Matrices de transición</text><text x="480" y="290" class="s">MOLUSCE 5.3 (QGIS)</text><text x="480" y="310" class="s">Ganancia, pérdida, persistencia, intercambio</text><text x="480" y="330" class="s">Análisis de intensidad · trayectorias</text><text x="480" y="350" class="s">Cambio por banda de altitud</text>
+  <rect class="dato" x="460" y="396" width="400" height="92" rx="8"/><text x="480" y="432" class="t">Variables explicativas</text><text x="480" y="458" class="s">Altitud, pendiente, distancia al drenaje</text><text x="480" y="478" class="s">Distancia a vías OSM (sensibilidad)</text>
+  <rect class="caja" x="460" y="524" width="400" height="112" rx="8"/><text x="480" y="560" class="t">Potencial de transición + AC</text><text x="480" y="586" class="s">Regresión logística y red neuronal</text><text x="480" y="606" class="s">Calibración 1986→2001</text><text x="480" y="626" class="s">Cuotas Markov: estándar, ajustada, oráculo</text>
+  <rect class="caja" x="460" y="672" width="400" height="112" rx="8"/><text x="480" y="708" class="t">Validación contra 2025</text><text x="480" y="734" class="s">Figura de mérito</text><text x="480" y="754" class="s">Líneas base: persistencia y azar</text><text x="480" y="774" class="s">(30 asignaciones aleatorias)</text>
+  <rect class="clave" x="460" y="820" width="400" height="92" rx="8" style="fill:#2f6f58"/><text x="480" y="856" class="tb">Escenario 2040</text><text x="480" y="882" class="sb">Calibración 2001→2025 · LR</text><text x="480" y="902" class="sb">Contraste con CA-Markov</text>
+  <path class="fl" d="M420,678 H440 V294 H458"/><path class="fl" d="M660,360 V394"/><path class="fl" d="M660,488 V522"/><path class="fl" d="M660,636 V670"/><path class="fl" d="M660,784 V818"/>
+  <!-- OE3 -->
+  <rect class="dato" x="900" y="100" width="190" height="112" rx="8"/><text x="916" y="136" class="t">Lluvia IDEAM</text><text x="916" y="160" class="s">Máximos diarios</text><text x="916" y="180" class="s">Registros de 10 min</text><text x="916" y="200" class="s">(datos abiertos)</text>
+  <rect class="dato" x="1110" y="100" width="190" height="112" rx="8"/><text x="1126" y="136" class="t">Suelos</text><text x="1126" y="160" class="s">Grupos</text><text x="1126" y="180" class="s">hidrológicos A–D</text><text x="1126" y="200" class="s">(SoilGrids)</text>
+  <rect class="caja" x="900" y="248" width="190" height="132" rx="8"/><text x="916" y="284" class="t">Tormenta</text><text x="916" y="306" class="t">de diseño</text><text x="916" y="330" class="s">Frecuencia, IDF</text><text x="916" y="350" class="s">Bloques alternos</text><text x="916" y="370" class="s">Tr 50 y 100 años</text>
+  <rect class="caja" x="1110" y="248" width="190" height="132" rx="8"/><text x="1126" y="284" class="t">Número</text><text x="1126" y="306" class="t">de curva</text><text x="1126" y="330" class="s">Cobertura × suelo</text><text x="1126" y="350" class="s">TR-55, ajuste por</text><text x="1126" y="370" class="s">pendiente (sensib.)</text>
+  <rect class="caja" x="900" y="416" width="400" height="132" rx="8"/><text x="920" y="452" class="t">Modelo HEC-HMS 4.14</text><text x="920" y="478" class="s">9 subcuencas · pérdidas SCS-CN (Iₐ = 0,2 S)</text><text x="920" y="498" class="s">Hidrograma unitario SCS · retardo de Kirpich</text><text x="920" y="518" class="s">Tránsito Muskingum-Cunge</text><text x="920" y="538" class="s">Sin calibrar con caudales observados</text>
+  <rect class="clave" x="900" y="584" width="400" height="92" rx="8" style="fill:#1f6f8b"/><text x="920" y="620" class="tb">Hidrogramas en la salida</text><text x="920" y="646" class="sb">Caudal pico y volumen</text><text x="920" y="666" class="sb">Cobertura 1986 vs 2025</text>
+  <path class="fl" d="M995,212 V246"/><path class="fl" d="M1205,212 V246"/><path class="fl" d="M995,380 V414"/><path class="fl" d="M1205,380 V414"/><path class="fl" d="M1100,548 V582"/>
+  <path class="fl2" d="M440,294 V88 H1100 V314 H1108"/>
+  <!-- OE4 -->
+  <rect class="caja" x="1340" y="248" width="380" height="132" rx="8"/><text x="1360" y="284" class="t">Atribución del cambio</text><text x="1360" y="310" class="s">ΔQ pico y ΔV entre coberturas</text><text x="1360" y="330" class="s">Transiciones que más aportan</text><text x="1360" y="350" class="s">Áreas críticas de escorrentía</text>
+  <rect class="caja" x="1340" y="416" width="380" height="132" rx="8"/><text x="1360" y="452" class="t">Sensibilidad</text><text x="1360" y="478" class="s">Grupos hidrológicos ± · pendiente</text><text x="1360" y="498" class="s">Tiempo de retardo (Kirpich vs NRCS)</text><text x="1360" y="518" class="s">Mapa propio vs armonizado,</text><text x="1360" y="538" class="s">Hansen y MapBiomas</text>
+  <rect class="clave" x="1340" y="584" width="380" height="92" rx="8" style="fill:#d0673a"/><text x="1360" y="620" class="tb">¿Cuánto pesa la cobertura?</text><text x="1360" y="646" class="sb">Señal del cambio frente a</text><text x="1360" y="666" class="sb">las demás incertidumbres</text>
+  <path class="fl" d="M1300,630 H1320 V314 H1338"/><path class="fl" d="M1530,380 V414"/><path class="fl" d="M1530,548 V582"/>
+  <path class="fl2" d="M220,872 V950 H1320 V500 H1338"/>
+  <!-- leyenda -->
+  <g transform="translate(900,740)">
+    <rect class="dato" x="0" y="0" width="34" height="22" rx="4"/><text x="46" y="17" class="s">Dato de entrada</text>
+    <rect class="caja" x="170" y="0" width="34" height="22" rx="4"/><text x="216" y="17" class="s">Proceso</text>
+    <rect class="clave" x="300" y="0" width="34" height="22" rx="4"/><text x="346" y="17" class="s">Producto</text>
+    <path class="fl2" d="M0,60 H40"/><text x="52" y="66" class="s">Los mapas alimentan OE3 y OE4</text>
+  </g>
+</svg>

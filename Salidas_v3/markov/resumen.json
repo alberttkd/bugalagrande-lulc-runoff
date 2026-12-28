@@ -1,0 +1,114 @@
+{
+  "area_cuenca_ha": 70372.3,
+  "escenarios": {
+    "A": {
+      "correccion_max_P15": 0.00161,
+      "correccion_max_anual": 0.00078,
+      "pixeles_soporte": 760859,
+      "estacionaria_pct": {
+        "Bosque": 84.9,
+        "Agua": 0.2,
+        "Páramo": 2.2,
+        "Pastos": 10.8,
+        "Urbano": 0.2,
+        "Cultivo": 1.7
+      }
+    },
+    "B": {
+      "correccion_max_P15": 0.0,
+      "correccion_max_anual": 0.00382,
+      "pixeles_soporte": 753282,
+      "estacionaria_pct": {
+        "Bosque": 55.3,
+        "Agua": 0.9,
+        "Páramo": 6.9,
+        "Pastos": 34.5,
+        "Urbano": 0.1,
+        "Cultivo": 2.3
+      }
+    },
+    "C": {
+      "correccion_max_P15": 0.04516,
+      "correccion_max_anual": 0.01139,
+      "pixeles_soporte": 761382,
+      "estacionaria_pct": {
+        "Bosque": 79.5,
+        "Agua": 0.3,
+        "Páramo": 3.4,
+        "Pastos": 14.2,
+        "Urbano": 0.2,
+        "Cultivo": 2.4
+      }
+    },
+    "D": {
+      "correccion_max_P15": 0.01379,
+      "correccion_max_anual": 0.00704,
+      "pixeles_soporte": 760859,
+      "estacionaria_pct": {
+        "Bosque": 73.1,
+        "Agua": 0.2,
+        "Páramo": 4.9,
+        "Pastos": 19.2,
+        "Urbano": 0.2,
+        "Cultivo": 2.3
+      }
+    }
+  },
+  "agua_reasignada": {
+    "m86": {
+      "agua_antes_px": 9508,
+      "agua_reasignada_px": 3970,
+      "destino": {
+        "Bosque": 2685,
+        "Páramo": 30,
+        "Pastos": 470,
+        "Urbano": 147,
+        "Cultivo": 638
+      }
+    },
+    "m01": {
+      "agua_antes_px": 14992,
+      "agua_reasignada_px": 9055,
+      "destino": {
+        "Bosque": 5265,
+        "Páramo": 467,
+        "Pastos": 3191,
+        "Urbano": 10,
+        "Cultivo": 122
+      }
+    },
+    "m25": {
+      "agua_antes_px": 4723,
+      "agua_reasignada_px": 1195,
+      "destino": {
+        "Bosque": 731,
+        "Páramo": 3,
+        "Pastos": 328,
+        "Urbano": 11,
+        "Cultivo": 122
+      }
+    },
+    "h01": {
+      "agua_antes_px": 24516,
+      "agua_reasignada_px": 19081,
+      "destino": {
+        "Bosque": 11397,
+        "Páramo": 257,
+        "Pastos": 6893,
+        "Urbano": 12,
+        "Cultivo": 522
+      }
+    },
+    "h25": {
+      "agua_antes_px": 21055,
+      "agua_reasignada_px": 17265,
+      "destino": {
+        "Bosque": 10816,
+        "Páramo": 82,
+        "Pastos": 5515,
+        "Urbano": 26,
+        "Cultivo": 826
+      }
+    }
+  }
+}

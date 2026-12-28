@@ -1,0 +1,189 @@
+{
+  "A": {
+    "ganancia_ha": 10637.7,
+    "perdida_ha": 2488.0,
+    "ganancia_por_origen_ha": {
+      "Agua": 945.4,
+      "Páramo": 635.9,
+      "Pastos": 8267.2,
+      "Urbano": 12.9,
+      "Cultivo": 776.3
+    },
+    "cota_p10_50_90": {
+      "ganancia": [
+        1054.3,
+        1881.5,
+        3161.2
+      ],
+      "bosque_estable": [
+        1554.9,
+        2330.5,
+        3413.0
+      ],
+      "perdida": [
+        1454.6,
+        2122.9,
+        2963.4
+      ]
+    },
+    "pendiente_p10_50_90": {
+      "ganancia": [
+        6.5,
+        20.8,
+        36.3
+      ],
+      "bosque_estable": [
+        14.5,
+        26.8,
+        37.2
+      ]
+    },
+    "ganancia_a_dist_bosque2001_pct": {
+      "<= 60 m": 53.9,
+      "<= 150 m": 81.8,
+      "<= 300 m": 93.6,
+      "<= 1000 m": 100.0
+    },
+    "ganancia_por_franja_ha": {
+      "0-1200 m": 2946.7,
+      "1200-1800 m": 2052.0,
+      "1800-2400 m": 2365.9,
+      "2400-3000 m": 1834.5,
+      "3000-5000 m": 1438.6
+    }
+  },
+  "B": {
+    "Bosque": {
+      "n": 356617,
+      "ndvi_2001_med": 0.796,
+      "ndvi_2025_med": 0.828,
+      "delta_med": 0.03,
+      "delta_p25_p75": [
+        -0.0,
+        0.1
+      ]
+    },
+    "Páramo": {
+      "n": 34625,
+      "ndvi_2001_med": 0.513,
+      "ndvi_2025_med": 0.538,
+      "delta_med": 0.027,
+      "delta_p25_p75": [
+        -0.0,
+        0.1
+      ]
+    },
+    "Pastos": {
+      "n": 111294,
+      "ndvi_2001_med": 0.655,
+      "ndvi_2025_med": 0.724,
+      "delta_med": 0.069,
+      "delta_p25_p75": [
+        -0.0,
+        0.1
+      ]
+    }
+  },
+  "C": {
+    "ndvi_2001_ganancia": [
+      0.6,
+      0.7,
+      0.8
+    ],
+    "ndvi_2025_ganancia": [
+      0.7,
+      0.8,
+      0.9
+    ],
+    "ndvi_2025_bosque_estable": [
+      0.8,
+      0.8,
+      0.9
+    ],
+    "ndvi_2001_pastos_estables": [
+      0.6,
+      0.7,
+      0.7
+    ]
+  },
+  "D_irmad": {
+    "iteraciones": 40,
+    "rho_canonicas": [
+      0.5015,
+      0.5773,
+      0.6882,
+      0.8271,
+      0.9765,
+      0.9806
+    ],
+    "n_pseudoinvariantes": 648,
+    "pseudoinvariantes_por_clase_2001_pct": {
+      "Bosque": 84.3,
+      "Agua": 0.2,
+      "Páramo": 12.7,
+      "Pastos": 2.3,
+      "Urbano": 0.0,
+      "Cultivo": 0.6
+    },
+    "coeficientes_2001_igual_a_mas_b_por_2025": {
+      "BLUE": [
+        0.00367,
+        1.3056
+      ],
+      "GREEN": [
+        -0.00757,
+        1.2823
+      ],
+      "RED": [
+        -0.00587,
+        1.2805
+      ],
+      "NIR": [
+        -0.01292,
+        1.0214
+      ],
+      "SWIR1": [
+        -0.01613,
+        1.1696
+      ],
+      "SWIR2": [
+        -0.00565,
+        1.0946
+      ]
+    }
+  },
+  "D_bosque_ha_soporte_comun": {
+    "v3 (modelos y ROIs propios de cada periodo)": [
+      39479.8,
+      47629.5,
+      8149.7
+    ],
+    "RF unico (ROIs 2001) sin normalizar": [
+      36048.1,
+      48224.6,
+      12176.5
+    ],
+    "RF unico (ROIs 2001) + IR-MAD 2025->2001": [
+      36048.1,
+      39883.5,
+      3835.4
+    ]
+  },
+  "E_cota_muestras_bosque_p10_50_90": {
+    "P1986": [
+      1681.7,
+      2731.0,
+      3474.7
+    ],
+    "P2001": [
+      1982.6,
+      2888.3,
+      3520.8
+    ],
+    "P2025": [
+      1679.3,
+      2416.8,
+      3404.5
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+﻿highway,tramos,km,grupo
+track,464,643.2,secundarias/locales
+unclassified,138,343.9,secundarias/locales
+tertiary,122,307.9,principales
+residential,827,128.9,secundarias/locales
+trunk,91,46.4,principales
+service,218,45.6,secundarias/locales
+secondary,43,17.2,principales
+primary,36,10.3,principales
+trunk_link,28,2.5,principales
+tertiary_link,2,0.1,principales

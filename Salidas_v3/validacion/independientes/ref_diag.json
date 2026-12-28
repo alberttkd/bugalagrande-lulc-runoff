@@ -1,0 +1,13 @@
+{
+  "umbral_treecover_pct": 30,
+  "cota_paramo_m": 3200,
+  "mapbiomas": "mapbiomas_c2_bugalagrande_1986_2001_ultimo.tif",
+  "urls": {
+    "worldcover": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N03W078_Map.tif",
+    "treecover2000": "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2024-v1.12/Hansen_GFC-2024-v1.12_treecover2000_10N_080W.tif",
+    "lossyear": "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2024-v1.12/Hansen_GFC-2024-v1.12_lossyear_10N_080W.tif",
+    "gain": "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2024-v1.12/Hansen_GFC-2024-v1.12_gain_10N_080W.tif"
+  },
+  "ganancia_hansen_2000_2012_pct_cuenca": 0.3577824285158762,
+  "perdida_hansen_2001_2024_pct_cuenca": 4.237135626345774
+}

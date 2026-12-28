@@ -1,0 +1,293 @@
+Gage Manager: Bugalagrande_OE3
+     Gage Manager: Bugalagrande_OE3
+     Version: 4.14
+     Filepath Separator: \
+End: 
+
+Gage: SC03_Tr50
+     Gage: SC03_Tr50
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC03/PRECIP-INC//10MIN/TR50/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC06_Tr50
+     Gage: SC06_Tr50
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC06/PRECIP-INC//10MIN/TR50/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC02_Tr100
+     Gage: SC02_Tr100
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC02/PRECIP-INC//10MIN/TR100/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC08_Tr100
+     Gage: SC08_Tr100
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC08/PRECIP-INC//10MIN/TR100/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC09_Tr50
+     Gage: SC09_Tr50
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC09/PRECIP-INC//10MIN/TR50/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC07_Tr100
+     Gage: SC07_Tr100
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC07/PRECIP-INC//10MIN/TR100/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC09_Tr100
+     Gage: SC09_Tr100
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC09/PRECIP-INC//10MIN/TR100/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC06_Tr100
+     Gage: SC06_Tr100
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC06/PRECIP-INC//10MIN/TR100/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC01_Tr100
+     Gage: SC01_Tr100
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC01/PRECIP-INC//10MIN/TR100/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC05_Tr100
+     Gage: SC05_Tr100
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC05/PRECIP-INC//10MIN/TR100/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC01_Tr50
+     Gage: SC01_Tr50
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC01/PRECIP-INC//10MIN/TR50/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC04_Tr100
+     Gage: SC04_Tr100
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC04/PRECIP-INC//10MIN/TR100/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC08_Tr50
+     Gage: SC08_Tr50
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC08/PRECIP-INC//10MIN/TR50/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC05_Tr50
+     Gage: SC05_Tr50
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC05/PRECIP-INC//10MIN/TR50/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC04_Tr50
+     Gage: SC04_Tr50
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC04/PRECIP-INC//10MIN/TR50/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC07_Tr50
+     Gage: SC07_Tr50
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC07/PRECIP-INC//10MIN/TR50/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC03_Tr100
+     Gage: SC03_Tr100
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC03/PRECIP-INC//10MIN/TR100/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 
+
+Gage: SC02_Tr50
+     Gage: SC02_Tr50
+     Gage Type: Precipitation
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Reference Height Units: Meters
+     Reference Height: 9999.9
+     Data Source Type: External DSS
+     Filename: lluvia_diseno.dss
+     Pathname: //SC02/PRECIP-INC//10MIN/TR50/
+     Variant: Variant-1
+       Start Time: 1 January 2000, 00:00
+       End Time: 3 January 2000, 00:00
+     End Variant: Variant-1
+End: 

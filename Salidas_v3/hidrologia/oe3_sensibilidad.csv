@@ -1,0 +1,17 @@
+﻿base,factor,Tr,dQpico_pct,dlamina_pct
+CN_1986,cobertura (otro año),50,-2.75,-2.43
+CN_1986,cobertura (otro año),100,-2.29,-2.24
+CN_1986,CN ajustado por pendiente,50,22.79,15.88
+CN_1986,CN ajustado por pendiente,100,20.87,14.76
+CN_1986,grupo hidrológico de la propuesta,50,-20.83,-17.59
+CN_1986,grupo hidrológico de la propuesta,100,-18.56,-16.34
+CN_1986,retardo NRCS en vez de Kirpich,50,-12.92,-0.04
+CN_1986,retardo NRCS en vez de Kirpich,100,-13.62,-0.04
+CN_2025,cobertura (otro año),50,2.83,2.49
+CN_2025,cobertura (otro año),100,2.34,2.29
+CN_2025,CN ajustado por pendiente,50,23.4,16.5
+CN_2025,CN ajustado por pendiente,100,21.24,15.33
+CN_2025,grupo hidrológico de la propuesta,50,-21.8,-18.42
+CN_2025,grupo hidrológico de la propuesta,100,-19.89,-17.11
+CN_2025,retardo NRCS en vez de Kirpich,50,-13.68,-0.05
+CN_2025,retardo NRCS en vez de Kirpich,100,-14.66,-0.04

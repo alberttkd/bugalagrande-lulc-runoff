@@ -1,0 +1,7 @@
+﻿simulacion,cambio_simulado_pct,FoM_modelo_pct,FoM_azar_media_pct,FoM_azar_min_pct,FoM_azar_max_pct,correcto_modelo_pct,correcto_persistencia_pct
+ANN_estandar,14.423,4.846,9.242,9.131,9.334,68.196,78.796
+ANN_ajustada,17.097,6.155,10.74,10.601,10.857,66.913,78.796
+ANN_oraculo,12.886,6.582,11.774,11.668,11.88,70.443,78.796
+LR_estandar,17.995,15.275,9.592,9.497,9.719,71.981,78.796
+LR_ajustada,23.365,15.958,10.244,10.163,10.34,68.697,78.796
+LR_oraculo,15.028,20.272,12.025,11.9,12.14,76.834,78.796

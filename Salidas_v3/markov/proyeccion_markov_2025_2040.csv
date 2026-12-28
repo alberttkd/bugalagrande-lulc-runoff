@@ -1,0 +1,97 @@
+﻿escenario,nombre,anio,clase,porcentaje,area_ha_cuenca
+A,Tendencia 2001–2025,2025,Bosque,69.923,49206.758
+A,Tendencia 2001–2025,2025,Agua,0.454,319.786
+A,Tendencia 2001–2025,2025,Páramo,5.421,3814.95
+A,Tendencia 2001–2025,2025,Pastos,20.951,14743.953
+A,Tendencia 2001–2025,2025,Urbano,0.235,165.241
+A,Tendencia 2001–2025,2025,Cultivo,3.015,2121.662
+A,Tendencia 2001–2025,2030,Bosque,71.516,50327.827
+A,Tendencia 2001–2025,2030,Agua,0.421,295.973
+A,Tendencia 2001–2025,2030,Páramo,5.3,3729.857
+A,Tendencia 2001–2025,2030,Pastos,19.496,13719.467
+A,Tendencia 2001–2025,2030,Urbano,0.252,177.025
+A,Tendencia 2001–2025,2030,Cultivo,3.016,2122.201
+A,Tendencia 2001–2025,2035,Bosque,72.957,51341.415
+A,Tendencia 2001–2025,2035,Agua,0.391,275.061
+A,Tendencia 2001–2025,2035,Páramo,5.183,3647.262
+A,Tendencia 2001–2025,2035,Pastos,18.244,12838.635
+A,Tendencia 2001–2025,2035,Urbano,0.265,186.591
+A,Tendencia 2001–2025,2035,Cultivo,2.961,2083.386
+A,Tendencia 2001–2025,2040,Bosque,74.256,52255.883
+A,Tendencia 2001–2025,2040,Agua,0.364,256.365
+A,Tendencia 2001–2025,2040,Páramo,5.069,3567.275
+A,Tendencia 2001–2025,2040,Pastos,17.168,12081.814
+A,Tendencia 2001–2025,2040,Urbano,0.276,194.054
+A,Tendencia 2001–2025,2040,Cultivo,2.866,2016.959
+B,Tendencia 1986–2001,2025,Bosque,69.923,49206.758
+B,Tendencia 1986–2001,2025,Agua,0.454,319.786
+B,Tendencia 1986–2001,2025,Páramo,5.421,3814.95
+B,Tendencia 1986–2001,2025,Pastos,20.951,14743.953
+B,Tendencia 1986–2001,2025,Urbano,0.235,165.241
+B,Tendencia 1986–2001,2025,Cultivo,3.015,2121.662
+B,Tendencia 1986–2001,2030,Bosque,67.935,47807.375
+B,Tendencia 1986–2001,2030,Agua,0.524,369.012
+B,Tendencia 1986–2001,2030,Páramo,5.549,3904.738
+B,Tendencia 1986–2001,2030,Pastos,22.928,16134.651
+B,Tendencia 1986–2001,2030,Urbano,0.181,127.044
+B,Tendencia 1986–2001,2030,Cultivo,2.884,2029.531
+B,Tendencia 1986–2001,2035,Bosque,66.223,46602.818
+B,Tendencia 1986–2001,2035,Agua,0.583,410.621
+B,Tendencia 1986–2001,2035,Páramo,5.663,3984.961
+B,Tendencia 1986–2001,2035,Pastos,24.616,17322.718
+B,Tendencia 1986–2001,2035,Urbano,0.15,105.583
+B,Tendencia 1986–2001,2035,Cultivo,2.765,1945.649
+B,Tendencia 1986–2001,2040,Bosque,64.75,45565.893
+B,Tendencia 1986–2001,2040,Agua,0.63,443.529
+B,Tendencia 1986–2001,2040,Páramo,5.764,4056.582
+B,Tendencia 1986–2001,2040,Pastos,26.061,18339.768
+B,Tendencia 1986–2001,2040,Urbano,0.133,93.309
+B,Tendencia 1986–2001,2040,Cultivo,2.662,1873.269
+C,Tendencia larga 1986–2025,2025,Bosque,69.923,49206.758
+C,Tendencia larga 1986–2025,2025,Agua,0.454,319.786
+C,Tendencia larga 1986–2025,2025,Páramo,5.421,3814.95
+C,Tendencia larga 1986–2025,2025,Pastos,20.951,14743.953
+C,Tendencia larga 1986–2025,2025,Urbano,0.235,165.241
+C,Tendencia larga 1986–2025,2025,Cultivo,3.015,2121.662
+C,Tendencia larga 1986–2025,2030,Bosque,70.686,49743.216
+C,Tendencia larga 1986–2025,2030,Agua,0.437,307.791
+C,Tendencia larga 1986–2025,2030,Páramo,5.372,3780.078
+C,Tendencia larga 1986–2025,2030,Pastos,20.226,14233.528
+C,Tendencia larga 1986–2025,2030,Urbano,0.241,169.728
+C,Tendencia larga 1986–2025,2030,Cultivo,3.038,2138.01
+C,Tendencia larga 1986–2025,2035,Bosque,71.398,50244.327
+C,Tendencia larga 1986–2025,2035,Agua,0.421,296.262
+C,Tendencia larga 1986–2025,2035,Páramo,5.323,3746.079
+C,Tendencia larga 1986–2025,2035,Pastos,19.582,13780.663
+C,Tendencia larga 1986–2025,2035,Urbano,0.247,174.148
+C,Tendencia larga 1986–2025,2035,Cultivo,3.028,2130.871
+C,Tendencia larga 1986–2025,2040,Bosque,72.062,50712.065
+C,Tendencia larga 1986–2025,2040,Agua,0.405,285.226
+C,Tendencia larga 1986–2025,2040,Páramo,5.276,3712.96
+C,Tendencia larga 1986–2025,2040,Pastos,19.01,13377.99
+C,Tendencia larga 1986–2025,2040,Urbano,0.251,176.87
+C,Tendencia larga 1986–2025,2040,Cultivo,2.994,2107.239
+D,2001–2025 armonizado (sensibilidad),2025,Bosque,61.967,43607.773
+D,2001–2025 armonizado (sensibilidad),2025,Agua,0.498,350.54
+D,2001–2025 armonizado (sensibilidad),2025,Páramo,5.713,4020.199
+D,2001–2025 armonizado (sensibilidad),2025,Pastos,28.84,20295.688
+D,2001–2025 armonizado (sensibilidad),2025,Urbano,0.19,133.741
+D,2001–2025 armonizado (sensibilidad),2025,Cultivo,2.791,1964.409
+D,2001–2025 armonizado (sensibilidad),2030,Bosque,62.96,44306.433
+D,2001–2025 armonizado (sensibilidad),2030,Agua,0.467,328.789
+D,2001–2025 armonizado (sensibilidad),2030,Páramo,5.689,4003.386
+D,2001–2025 armonizado (sensibilidad),2030,Pastos,27.875,19616.118
+D,2001–2025 armonizado (sensibilidad),2030,Urbano,0.201,141.664
+D,2001–2025 armonizado (sensibilidad),2030,Cultivo,2.808,1975.96
+D,2001–2025 armonizado (sensibilidad),2035,Bosque,63.863,44941.846
+D,2001–2025 armonizado (sensibilidad),2035,Agua,0.44,309.684
+D,2001–2025 armonizado (sensibilidad),2035,Páramo,5.665,3986.882
+D,2001–2025 armonizado (sensibilidad),2035,Pastos,27.016,19011.713
+D,2001–2025 armonizado (sensibilidad),2035,Urbano,0.206,144.644
+D,2001–2025 armonizado (sensibilidad),2035,Cultivo,2.81,1977.58
+D,2001–2025 armonizado (sensibilidad),2040,Bosque,64.685,45520.272
+D,2001–2025 armonizado (sensibilidad),2040,Agua,0.417,293.18
+D,2001–2025 armonizado (sensibilidad),2040,Páramo,5.642,3970.682
+D,2001–2025 armonizado (sensibilidad),2040,Pastos,26.249,18472.137
+D,2001–2025 armonizado (sensibilidad),2040,Urbano,0.204,143.536
+D,2001–2025 armonizado (sensibilidad),2040,Cultivo,2.803,1972.545

@@ -1,0 +1,13 @@
+﻿serie,intervalo,clase,ganancia_ha,G_intensidad_ganancia_pct,perdida_ha,L_intensidad_perdida_pct,S_pct,ganancia,perdida
+v3,1986–2001,Bosque,4975.74,0.846,6009.12,0.996,1.218,latente,latente
+v3,1986–2001,Agua,177.66,2.221,134.91,1.834,1.218,activa,activa
+v3,1986–2001,Páramo,682.47,1.149,536.58,0.938,1.218,latente,latente
+v3,1986–2001,Pastos,5782.86,1.759,4849.83,1.541,1.218,activa,activa
+v3,1986–2001,Urbano,48.69,4.947,35.1,4.498,1.218,activa,activa
+v3,1986–2001,Cultivo,536.94,3.075,638.82,3.364,1.218,activa,activa
+v3,2001–2025,Bosque,10127.16,0.9,2451.33,0.261,0.883,activa,latente
+v3,2001–2025,Agua,47.07,0.62,263.88,2.062,0.883,latente,activa
+v3,2001–2025,Páramo,262.98,0.308,669.33,0.704,0.883,latente,latente
+v3,2001–2025,Pastos,2337.48,0.677,9871.83,1.877,0.883,latente,activa
+v3,2001–2025,Urbano,83.25,3.291,43.47,2.761,0.883,activa,activa
+v3,2001–2025,Cultivo,1311.57,3.403,869.67,3.113,0.883,activa,activa

@@ -1,0 +1,17 @@
+{
+ "fuente": "vias_osm_bugalagrande.json",
+ "osm_base": "2026-12-06T00:03:34Z",
+ "tramos_usados": 1969,
+ "principales": {
+  "km_total": 384.4,
+  "pixeles_via_en_cuenca": 4394,
+  "dist_media_cuenca_m": 3129.5,
+  "dist_p90_cuenca_m": 7463.4
+ },
+ "todas": {
+  "km_total": 1545.9,
+  "pixeles_via_en_cuenca": 14646,
+  "dist_media_cuenca_m": 1124.8,
+  "dist_p90_cuenca_m": 2642.7
+ }
+}

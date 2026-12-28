@@ -1,0 +1,7 @@
+﻿mapa,referencia,concordancia_global,pct_mapa_Bosque,pct_ref_Bosque,conc_usuario_Bosque,conc_productor_Bosque,pct_mapa_Natural no boscosa,pct_ref_Natural no boscosa,conc_usuario_Natural no boscosa,conc_productor_Natural no boscosa,pct_mapa_Agropecuaria,pct_ref_Agropecuaria,conc_usuario_Agropecuaria,conc_productor_Agropecuaria,pct_mapa_Agua,pct_ref_Agua,conc_usuario_Agua,conc_productor_Agua,pct_mapa_Urbana/sin vegetación,pct_ref_Urbana/sin vegetación,conc_usuario_Urbana/sin vegetación,conc_productor_Urbana/sin vegetación
+2025,WorldCover 2021,0.804,70.4854,67.0535,0.8584,0.9023,5.4248,8.3245,0.8419,0.5487,23.4771,23.9306,0.6486,0.6363,0.4571,0.0599,0.0614,0.4685,0.1556,0.6315,0.4511,0.1112
+2025arm,WorldCover 2021,0.7884,62.4859,66.4886,0.8882,0.8347,5.7104,8.4954,0.8288,0.5571,31.2169,24.3228,0.5936,0.7619,0.5001,0.0612,0.0557,0.4555,0.0866,0.6321,0.5406,0.0741
+1986,MapBiomas 1986,0.6988,60.8795,36.4813,0.5817,0.9707,5.5885,9.9115,0.9214,0.5195,32.7378,51.3751,0.8931,0.5691,0.7181,0.3318,0.0626,0.1354,0.0762,1.9002,0.3702,0.0148
+2001,MapBiomas 2001,0.7884,59.0647,42.339,0.6971,0.9725,6.1572,8.4057,0.9224,0.6757,33.9003,48.7076,0.9406,0.6547,0.7815,0.1512,0.0368,0.1902,0.0963,0.3966,0.6795,0.1649
+2025,MapBiomas 2023,0.705,70.4851,45.0852,0.6186,0.9671,5.4248,7.5337,0.9277,0.668,23.4773,46.9752,0.9277,0.4637,0.4571,0.0463,0.0193,0.191,0.1556,0.3596,0.4845,0.2097
+2025arm,MapBiomas 2023,0.7641,62.4858,44.3599,0.6768,0.9534,5.7105,7.6828,0.9391,0.698,31.217,47.5446,0.9188,0.6033,0.5001,0.0472,0.0175,0.1854,0.0866,0.3654,0.7902,0.1874

@@ -1,0 +1,125 @@
+Project: Bugalagrande_OE3
+     Description: OE3 - Escorrentia de diseno Tr 50 y 100, cobertura 1986 vs 2025 (SCS-CN)
+     Version: 4.14
+     Filepath Separator: \
+     DSS File Name: Bugalagrande_OE3.dss
+     Time Zone ID: America/Bogota
+End:
+
+Precipitation: Tr50
+     Filename: Tr50.met
+     Description: Bloque alterno 24 h, Tr 50
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+End:
+
+Precipitation: Tr100
+     Filename: Tr100.met
+     Description: Bloque alterno 24 h, Tr 100
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+End:
+
+Basin: CN_1986
+     Filename: CN_1986.basin
+     Description: CN2 mapa 1986
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+End:
+
+Basin: CN_2001
+     Filename: CN_2001.basin
+     Description: CN2 mapa 2001
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+End:
+
+Basin: CN_2025
+     Filename: CN_2025.basin
+     Description: CN2 mapa 2025
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+End:
+
+Basin: CN_2025arm
+     Filename: CN_2025arm.basin
+     Description: CN2 mapa 2025arm
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+End:
+
+Basin: CN_2040A
+     Filename: CN_2040A.basin
+     Description: CN2 mapa 2040A
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+End:
+
+Basin: CN_2040B
+     Filename: CN_2040B.basin
+     Description: CN2 mapa 2040B
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+End:
+
+Basin: CN_2040C
+     Filename: CN_2040C.basin
+     Description: CN2 mapa 2040C
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+End:
+
+Basin: CN_2040D
+     Filename: CN_2040D.basin
+     Description: CN2 mapa 2040D
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+End:
+
+Basin: CNpend_1986
+     Filename: CNpend_1986.basin
+     Description: CN2_ajust_pend mapa 1986
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+End:
+
+Basin: CNpend_2025
+     Filename: CNpend_2025.basin
+     Description: CN2_ajust_pend mapa 2025
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+End:
+
+Basin: CNprop_1986
+     Filename: CNprop_1986.basin
+     Description: CN2_hsg_propuesta mapa 1986
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+End:
+
+Basin: CNprop_2025
+     Filename: CNprop_2025.basin
+     Description: CN2_hsg_propuesta mapa 2025
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+End:
+
+Basin: LagNRCS_1986
+     Filename: LagNRCS_1986.basin
+     Description: CN2 mapa 1986
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+End:
+
+Basin: LagNRCS_2025
+     Filename: LagNRCS_2025.basin
+     Description: CN2 mapa 2025
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+End:
+
+Control: Diseno48h
+     FileName: Diseno48h.control
+     Description: 48 h, paso 5 min
+End:
+

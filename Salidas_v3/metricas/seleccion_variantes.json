@@ -1,0 +1,47 @@
+[
+  {
+    "periodo": "P1986",
+    "elegida": "topo",
+    "motivo": "Mayor F1 macro de las clases estimables, con diferencia superior a 0,01.",
+    "delta_f1_topo_menos_espectral": 0.1204257982288488,
+    "suma_tasas_alerta": {
+      "espectral": 65.10622260966987,
+      "topo": 13.134405866934785
+    },
+    "tasas_comparadas": [
+      "pct_agua_pendiente_gt30",
+      "pct_paramo_elevacion_lt3000",
+      "pct_cultivo_elevacion_gt3000"
+    ]
+  },
+  {
+    "periodo": "P2001",
+    "elegida": "topo",
+    "motivo": "Mayor F1 macro de las clases estimables, con diferencia superior a 0,01.",
+    "delta_f1_topo_menos_espectral": 0.04536921504866753,
+    "suma_tasas_alerta": {
+      "espectral": 60.28537333747286,
+      "topo": 25.16485678110913
+    },
+    "tasas_comparadas": [
+      "pct_agua_pendiente_gt30",
+      "pct_paramo_elevacion_lt3000",
+      "pct_cultivo_elevacion_gt3000"
+    ]
+  },
+  {
+    "periodo": "P2025",
+    "elegida": "topo",
+    "motivo": "Mayor F1 macro de las clases estimables, con diferencia superior a 0,01.",
+    "delta_f1_topo_menos_espectral": 0.034123841613861616,
+    "suma_tasas_alerta": {
+      "espectral": 55.69024127494409,
+      "topo": 4.521833315217524
+    },
+    "tasas_comparadas": [
+      "pct_agua_pendiente_gt30",
+      "pct_paramo_elevacion_lt3000",
+      "pct_cultivo_elevacion_gt3000"
+    ]
+  }
+]

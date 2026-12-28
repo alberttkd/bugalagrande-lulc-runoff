@@ -1,0 +1,29 @@
+﻿par,categoria,ha,pct_cuenca
+1986→2001,"Pérdida de bosque (a pastos, cultivo o urbano)",5279.31,7.9
+1986→2001,Recuperación de bosque (desde pastos o cultivo),4606.02,6.89
+1986→2001,Pastos → cultivo,253.98,0.38
+1986→2001,Expansión urbana,48.69,0.07
+1986→2001,Cambios en el límite bosque–páramo,1218.96,1.82
+1986→2001,"Otros cambios (agua, cultivo → pastos, ...)",797.4,1.19
+1986→2001,Sin cambio,54620.82,81.74
+2001→2025,"Pérdida de bosque (a pastos, cultivo o urbano)",2279.43,3.41
+2001→2025,Recuperación de bosque (desde pastos o cultivo),9274.68,13.88
+2001→2025,Pastos → cultivo,1217.16,1.82
+2001→2025,Expansión urbana,83.25,0.12
+2001→2025,Cambios en el límite bosque–páramo,932.31,1.4
+2001→2025,"Otros cambios (agua, cultivo → pastos, ...)",382.68,0.57
+2001→2025,Sin cambio,52655.67,78.8
+1986→2025,"Pérdida de bosque (a pastos, cultivo o urbano)",3411.99,5.11
+1986→2025,Recuperación de bosque (desde pastos o cultivo),9675.72,14.48
+1986→2025,Pastos → cultivo,1121.04,1.68
+1986→2025,Expansión urbana,89.01,0.13
+1986→2025,Cambios en el límite bosque–páramo,1095.3,1.64
+1986→2025,"Otros cambios (agua, cultivo → pastos, ...)",373.86,0.56
+1986→2025,Sin cambio,51058.26,76.41
+2001arm→2025arm,"Pérdida de bosque (a pastos, cultivo o urbano)",3267.54,4.89
+2001arm→2025arm,Recuperación de bosque (desde pastos o cultivo),7298.64,10.92
+2001arm→2025arm,Pastos → cultivo,929.61,1.39
+2001arm→2025arm,Expansión urbana,30.6,0.05
+2001arm→2025arm,Cambios en el límite bosque–páramo,493.38,0.74
+2001arm→2025arm,"Otros cambios (agua, cultivo → pastos, ...)",595.53,0.89
+2001arm→2025arm,Sin cambio,54209.88,81.12

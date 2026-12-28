@@ -1,0 +1,504 @@
+Run: Tr50_CN_1986
+     Default Description: Yes
+     Log File: Tr50_CN_1986.log
+     DSS File: Tr50_CN_1986.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:03
+     Basin: CN_1986
+     Precip: Tr50
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr100_CN_1986
+     Default Description: Yes
+     Log File: Tr100_CN_1986.log
+     DSS File: Tr100_CN_1986.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:06
+     Basin: CN_1986
+     Precip: Tr100
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr50_CN_2001
+     Default Description: Yes
+     Log File: Tr50_CN_2001.log
+     DSS File: Tr50_CN_2001.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:10
+     Basin: CN_2001
+     Precip: Tr50
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr100_CN_2001
+     Default Description: Yes
+     Log File: Tr100_CN_2001.log
+     DSS File: Tr100_CN_2001.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:14
+     Basin: CN_2001
+     Precip: Tr100
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr50_CN_2025
+     Default Description: Yes
+     Log File: Tr50_CN_2025.log
+     DSS File: Tr50_CN_2025.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:17
+     Basin: CN_2025
+     Precip: Tr50
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr100_CN_2025
+     Default Description: Yes
+     Log File: Tr100_CN_2025.log
+     DSS File: Tr100_CN_2025.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:21
+     Basin: CN_2025
+     Precip: Tr100
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr50_CN_2025arm
+     Default Description: Yes
+     Log File: Tr50_CN_2025arm.log
+     DSS File: Tr50_CN_2025arm.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:25
+     Basin: CN_2025arm
+     Precip: Tr50
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr100_CN_2025arm
+     Default Description: Yes
+     Log File: Tr100_CN_2025arm.log
+     DSS File: Tr100_CN_2025arm.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:28
+     Basin: CN_2025arm
+     Precip: Tr100
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr50_CN_2040A
+     Default Description: Yes
+     Log File: Tr50_CN_2040A.log
+     DSS File: Tr50_CN_2040A.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:31
+     Basin: CN_2040A
+     Precip: Tr50
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr100_CN_2040A
+     Default Description: Yes
+     Log File: Tr100_CN_2040A.log
+     DSS File: Tr100_CN_2040A.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:34
+     Basin: CN_2040A
+     Precip: Tr100
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr50_CN_2040B
+     Default Description: Yes
+     Log File: Tr50_CN_2040B.log
+     DSS File: Tr50_CN_2040B.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:38
+     Basin: CN_2040B
+     Precip: Tr50
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr100_CN_2040B
+     Default Description: Yes
+     Log File: Tr100_CN_2040B.log
+     DSS File: Tr100_CN_2040B.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:41
+     Basin: CN_2040B
+     Precip: Tr100
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr50_CN_2040C
+     Default Description: Yes
+     Log File: Tr50_CN_2040C.log
+     DSS File: Tr50_CN_2040C.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:45
+     Basin: CN_2040C
+     Precip: Tr50
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr100_CN_2040C
+     Default Description: Yes
+     Log File: Tr100_CN_2040C.log
+     DSS File: Tr100_CN_2040C.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:48
+     Basin: CN_2040C
+     Precip: Tr100
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr50_CN_2040D
+     Default Description: Yes
+     Log File: Tr50_CN_2040D.log
+     DSS File: Tr50_CN_2040D.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:52
+     Basin: CN_2040D
+     Precip: Tr50
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr100_CN_2040D
+     Default Description: Yes
+     Log File: Tr100_CN_2040D.log
+     DSS File: Tr100_CN_2040D.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:56
+     Basin: CN_2040D
+     Precip: Tr100
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr50_CNpend_1986
+     Default Description: Yes
+     Log File: Tr50_CNpend_1986.log
+     DSS File: Tr50_CNpend_1986.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:35:59
+     Basin: CNpend_1986
+     Precip: Tr50
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr100_CNpend_1986
+     Default Description: Yes
+     Log File: Tr100_CNpend_1986.log
+     DSS File: Tr100_CNpend_1986.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:36:03
+     Basin: CNpend_1986
+     Precip: Tr100
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr50_CNpend_2025
+     Default Description: Yes
+     Log File: Tr50_CNpend_2025.log
+     DSS File: Tr50_CNpend_2025.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:36:06
+     Basin: CNpend_2025
+     Precip: Tr50
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr100_CNpend_2025
+     Default Description: Yes
+     Log File: Tr100_CNpend_2025.log
+     DSS File: Tr100_CNpend_2025.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:36:10
+     Basin: CNpend_2025
+     Precip: Tr100
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr50_CNprop_1986
+     Default Description: Yes
+     Log File: Tr50_CNprop_1986.log
+     DSS File: Tr50_CNprop_1986.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:36:13
+     Basin: CNprop_1986
+     Precip: Tr50
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr100_CNprop_1986
+     Default Description: Yes
+     Log File: Tr100_CNprop_1986.log
+     DSS File: Tr100_CNprop_1986.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:36:16
+     Basin: CNprop_1986
+     Precip: Tr100
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr50_CNprop_2025
+     Default Description: Yes
+     Log File: Tr50_CNprop_2025.log
+     DSS File: Tr50_CNprop_2025.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:36:20
+     Basin: CNprop_2025
+     Precip: Tr50
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr100_CNprop_2025
+     Default Description: Yes
+     Log File: Tr100_CNprop_2025.log
+     DSS File: Tr100_CNprop_2025.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:36:23
+     Basin: CNprop_2025
+     Precip: Tr100
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr50_LagNRCS_1986
+     Default Description: Yes
+     Log File: Tr50_LagNRCS_1986.log
+     DSS File: Tr50_LagNRCS_1986.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:36:27
+     Basin: LagNRCS_1986
+     Precip: Tr50
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr100_LagNRCS_1986
+     Default Description: Yes
+     Log File: Tr100_LagNRCS_1986.log
+     DSS File: Tr100_LagNRCS_1986.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:36:31
+     Basin: LagNRCS_1986
+     Precip: Tr100
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr50_LagNRCS_2025
+     Default Description: Yes
+     Log File: Tr50_LagNRCS_2025.log
+     DSS File: Tr50_LagNRCS_2025.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:36:34
+     Basin: LagNRCS_2025
+     Precip: Tr50
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Tr100_LagNRCS_2025
+     Default Description: Yes
+     Log File: Tr100_LagNRCS_2025.log
+     DSS File: Tr100_LagNRCS_2025.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Last Execution Date: 5 December 2026
+     Last Execution Time: 22:36:37
+     Basin: LagNRCS_2025
+     Precip: Tr100
+     Control: Diseno48h
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+

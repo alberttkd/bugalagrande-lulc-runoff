@@ -1,0 +1,24 @@
+{
+ "pixeles": 742502,
+ "correccion_potencia_ajustada": 0.0,
+ "correccion_potencia_2040": 0.0018440219894422134,
+ "modelos": {
+  "val_ANN": {},
+  "val_LR": {},
+  "proy_LR": {},
+  "proy_ANN": {}
+ },
+ "parametros": {
+  "semilla": 2026,
+  "vecindad": 1,
+  "muestreo": "Stratified",
+  "muestras": 6000,
+  "ann_ocultas": [
+   10
+  ],
+  "ann_epocas": 300,
+  "ann_lrate": 0.1,
+  "ann_momentum": 0.05,
+  "lr_maxiter": 100
+ }
+}

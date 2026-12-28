@@ -1,0 +1,2165 @@
+{
+  "periodo": "P1986",
+  "rotulo_v3": "CV anidada por sitio con búfer de 300 m. Etiquetas de ROI o migradas.",
+  "pliegues": [
+    {
+      "centros_ajuste_pre_buffer": 40778,
+      "retirados_buffer": 0,
+      "centros_ajuste_pre_mcd": 23755,
+      "centros_ajuste_post_mcd": 18992,
+      "centros_ajuste_modelo": 6539,
+      "centros_prueba_preseleccion": 9784,
+      "centros_prueba_evaluables": 5564,
+      "distancia_minima_m": 429.53463189829057,
+      "prueba_migracion_solo_otsu": [],
+      "sitios_prueba": [
+        "P1986_004",
+        "P1986_006",
+        "P1986_020",
+        "P1986_027",
+        "P1986_031",
+        "P1986_033",
+        "P1986_035",
+        "P1986_044",
+        "P1986_048",
+        "P1986_050",
+        "P1986_058",
+        "P1986_061",
+        "P1986_064",
+        "P1986_066",
+        "P1986_069",
+        "P1986_078",
+        "P1986_087",
+        "P1986_089",
+        "P1986_090",
+        "P1986_096",
+        "P1986_107"
+      ],
+      "sitios_ajuste_por_clase": {
+        "1": 48,
+        "2": 14,
+        "3": 7,
+        "4": 18,
+        "5": 1,
+        "6": 1
+      },
+      "sitios_prueba_por_clase": {
+        "1": 12,
+        "2": 2,
+        "3": 1,
+        "4": 5,
+        "5": 0,
+        "6": 0
+      },
+      "pliegue": 1,
+      "seleccion": {
+        "espectral": {
+          "C": 1,
+          "gamma": 0.01,
+          "f1_macro_interno": 0.7230367063897726,
+          "rejilla": [
+            {
+              "C": 1,
+              "gamma": "scale",
+              "f1_macro": 0.7094522685829082
+            },
+            {
+              "C": 1,
+              "gamma": 0.01,
+              "f1_macro": 0.7230367063897726
+            },
+            {
+              "C": 1,
+              "gamma": 0.1,
+              "f1_macro": 0.7089468145957603
+            },
+            {
+              "C": 10,
+              "gamma": "scale",
+              "f1_macro": 0.705030056677557
+            },
+            {
+              "C": 10,
+              "gamma": 0.01,
+              "f1_macro": 0.7007268431768618
+            },
+            {
+              "C": 10,
+              "gamma": 0.1,
+              "f1_macro": 0.7063360865787502
+            },
+            {
+              "C": 100,
+              "gamma": "scale",
+              "f1_macro": 0.703039918212017
+            },
+            {
+              "C": 100,
+              "gamma": 0.01,
+              "f1_macro": 0.6955437966906061
+            },
+            {
+              "C": 100,
+              "gamma": 0.1,
+              "f1_macro": 0.70177091637692
+            }
+          ]
+        },
+        "topo": {
+          "C": 100,
+          "gamma": "scale",
+          "f1_macro_interno": 0.8259173330669067,
+          "rejilla": [
+            {
+              "C": 1,
+              "gamma": "scale",
+              "f1_macro": 0.7839643430535596
+            },
+            {
+              "C": 1,
+              "gamma": 0.01,
+              "f1_macro": 0.7623276816465802
+            },
+            {
+              "C": 1,
+              "gamma": 0.1,
+              "f1_macro": 0.7935161221732981
+            },
+            {
+              "C": 10,
+              "gamma": "scale",
+              "f1_macro": 0.8152379198268268
+            },
+            {
+              "C": 10,
+              "gamma": 0.01,
+              "f1_macro": 0.7759277401263374
+            },
+            {
+              "C": 10,
+              "gamma": 0.1,
+              "f1_macro": 0.8247180270716017
+            },
+            {
+              "C": 100,
+              "gamma": "scale",
+              "f1_macro": 0.8259173330669067
+            },
+            {
+              "C": 100,
+              "gamma": 0.01,
+              "f1_macro": 0.8142509225052157
+            },
+            {
+              "C": 100,
+              "gamma": 0.1,
+              "f1_macro": 0.8223672299168653
+            }
+          ]
+        }
+      },
+      "internos": [
+        {
+          "centros_ajuste_pre_buffer": 25782,
+          "retirados_buffer": 0,
+          "centros_ajuste_pre_mcd": 15441,
+          "centros_ajuste_post_mcd": 12455,
+          "centros_ajuste_modelo": 4779,
+          "centros_prueba_preseleccion": 14996,
+          "centros_prueba_evaluables": 8257,
+          "distancia_minima_m": 366.1966684720111,
+          "prueba_migracion_solo_otsu": [
+            "P2001 Urbano",
+            "P2001 Cultivo",
+            "P2025 Urbano",
+            "P2025 Cultivo"
+          ],
+          "sitios_prueba": [
+            "P1986_001",
+            "P1986_005",
+            "P1986_012",
+            "P1986_014",
+            "P1986_018",
+            "P1986_026",
+            "P1986_030",
+            "P1986_036",
+            "P1986_037",
+            "P1986_038",
+            "P1986_039",
+            "P1986_042",
+            "P1986_046",
+            "P1986_049",
+            "P1986_051",
+            "P1986_056",
+            "P1986_062",
+            "P1986_063",
+            "P1986_067",
+            "P1986_072",
+            "P1986_081",
+            "P1986_083",
+            "P1986_085",
+            "P1986_088",
+            "P1986_091",
+            "P1986_093",
+            "P1986_099",
+            "P1986_101",
+            "P1986_102",
+            "P1986_104",
+            "P1986_108"
+          ],
+          "sitios_ajuste_por_clase": {
+            "1": 32,
+            "2": 8,
+            "3": 5,
+            "4": 12,
+            "5": 0,
+            "6": 0
+          },
+          "sitios_prueba_por_clase": {
+            "1": 17,
+            "2": 6,
+            "3": 2,
+            "4": 6,
+            "5": 1,
+            "6": 1
+          }
+        },
+        {
+          "centros_ajuste_pre_buffer": 27889,
+          "retirados_buffer": 0,
+          "centros_ajuste_pre_mcd": 15443,
+          "centros_ajuste_post_mcd": 12542,
+          "centros_ajuste_modelo": 5559,
+          "centros_prueba_preseleccion": 12889,
+          "centros_prueba_evaluables": 8334,
+          "distancia_minima_m": 408.0441152620633,
+          "prueba_migracion_solo_otsu": [],
+          "sitios_prueba": [
+            "P1986_003",
+            "P1986_011",
+            "P1986_013",
+            "P1986_015",
+            "P1986_016",
+            "P1986_017",
+            "P1986_022",
+            "P1986_024",
+            "P1986_032",
+            "P1986_034",
+            "P1986_040",
+            "P1986_041",
+            "P1986_047",
+            "P1986_052",
+            "P1986_053",
+            "P1986_057",
+            "P1986_068",
+            "P1986_071",
+            "P1986_074",
+            "P1986_076",
+            "P1986_079",
+            "P1986_080",
+            "P1986_084",
+            "P1986_086",
+            "P1986_092",
+            "P1986_095",
+            "P1986_097",
+            "P1986_098",
+            "P1986_100"
+          ],
+          "sitios_ajuste_por_clase": {
+            "1": 32,
+            "2": 9,
+            "3": 5,
+            "4": 13,
+            "5": 1,
+            "6": 1
+          },
+          "sitios_prueba_por_clase": {
+            "1": 17,
+            "2": 5,
+            "3": 3,
+            "4": 5,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "centros_ajuste_pre_buffer": 27885,
+          "retirados_buffer": 0,
+          "centros_ajuste_pre_mcd": 16621,
+          "centros_ajuste_post_mcd": 12378,
+          "centros_ajuste_modelo": 5611,
+          "centros_prueba_preseleccion": 12893,
+          "centros_prueba_evaluables": 7028,
+          "distancia_minima_m": 408.0441152620633,
+          "prueba_migracion_solo_otsu": [],
+          "sitios_prueba": [
+            "P1986_002",
+            "P1986_007",
+            "P1986_008",
+            "P1986_009",
+            "P1986_010",
+            "P1986_019",
+            "P1986_021",
+            "P1986_023",
+            "P1986_025",
+            "P1986_028",
+            "P1986_029",
+            "P1986_043",
+            "P1986_045",
+            "P1986_054",
+            "P1986_055",
+            "P1986_059",
+            "P1986_060",
+            "P1986_065",
+            "P1986_070",
+            "P1986_073",
+            "P1986_075",
+            "P1986_077",
+            "P1986_082",
+            "P1986_094",
+            "P1986_103",
+            "P1986_105",
+            "P1986_106",
+            "P1986_109"
+          ],
+          "sitios_ajuste_por_clase": {
+            "1": 32,
+            "2": 11,
+            "3": 4,
+            "4": 11,
+            "5": 1,
+            "6": 1
+          },
+          "sitios_prueba_por_clase": {
+            "1": 16,
+            "2": 3,
+            "3": 3,
+            "4": 7,
+            "5": 0,
+            "6": 0
+          }
+        }
+      ]
+    },
+    {
+      "centros_ajuste_pre_buffer": 40861,
+      "retirados_buffer": 0,
+      "centros_ajuste_pre_mcd": 22715,
+      "centros_ajuste_post_mcd": 19025,
+      "centros_ajuste_modelo": 6654,
+      "centros_prueba_preseleccion": 9701,
+      "centros_prueba_evaluables": 6891,
+      "distancia_minima_m": 335.4101966249685,
+      "prueba_migracion_solo_otsu": [],
+      "sitios_prueba": [
+        "P1986_001",
+        "P1986_011",
+        "P1986_013",
+        "P1986_014",
+        "P1986_017",
+        "P1986_024",
+        "P1986_041",
+        "P1986_042",
+        "P1986_054",
+        "P1986_056",
+        "P1986_063",
+        "P1986_068",
+        "P1986_070",
+        "P1986_079",
+        "P1986_083",
+        "P1986_086",
+        "P1986_088",
+        "P1986_099",
+        "P1986_105",
+        "P1986_106",
+        "P1986_108",
+        "P1986_109"
+      ],
+      "sitios_ajuste_por_clase": {
+        "1": 48,
+        "2": 12,
+        "3": 8,
+        "4": 18,
+        "5": 1,
+        "6": 1
+      },
+      "sitios_prueba_por_clase": {
+        "1": 13,
+        "2": 4,
+        "3": 1,
+        "4": 5,
+        "5": 0,
+        "6": 0
+      },
+      "pliegue": 2,
+      "seleccion": {
+        "espectral": {
+          "C": 1,
+          "gamma": 0.01,
+          "f1_macro_interno": 0.7110479381365593,
+          "rejilla": [
+            {
+              "C": 1,
+              "gamma": "scale",
+              "f1_macro": 0.7102284885694873
+            },
+            {
+              "C": 1,
+              "gamma": 0.01,
+              "f1_macro": 0.7110479381365593
+            },
+            {
+              "C": 1,
+              "gamma": 0.1,
+              "f1_macro": 0.7098541091709282
+            },
+            {
+              "C": 10,
+              "gamma": "scale",
+              "f1_macro": 0.694200416467176
+            },
+            {
+              "C": 10,
+              "gamma": 0.01,
+              "f1_macro": 0.7082935485382885
+            },
+            {
+              "C": 10,
+              "gamma": 0.1,
+              "f1_macro": 0.6957522196800155
+            },
+            {
+              "C": 100,
+              "gamma": "scale",
+              "f1_macro": 0.6958473527523971
+            },
+            {
+              "C": 100,
+              "gamma": 0.01,
+              "f1_macro": 0.6900836393840211
+            },
+            {
+              "C": 100,
+              "gamma": 0.1,
+              "f1_macro": 0.6953248901684256
+            }
+          ]
+        },
+        "topo": {
+          "C": 100,
+          "gamma": 0.1,
+          "f1_macro_interno": 0.8507704366553647,
+          "rejilla": [
+            {
+              "C": 1,
+              "gamma": "scale",
+              "f1_macro": 0.7993882500412364
+            },
+            {
+              "C": 1,
+              "gamma": 0.01,
+              "f1_macro": 0.7720556140450597
+            },
+            {
+              "C": 1,
+              "gamma": 0.1,
+              "f1_macro": 0.8127746849126238
+            },
+            {
+              "C": 10,
+              "gamma": "scale",
+              "f1_macro": 0.8329364543835216
+            },
+            {
+              "C": 10,
+              "gamma": 0.01,
+              "f1_macro": 0.795126111432216
+            },
+            {
+              "C": 10,
+              "gamma": 0.1,
+              "f1_macro": 0.8401386837229637
+            },
+            {
+              "C": 100,
+              "gamma": "scale",
+              "f1_macro": 0.8440869573419933
+            },
+            {
+              "C": 100,
+              "gamma": 0.01,
+              "f1_macro": 0.8321793610288295
+            },
+            {
+              "C": 100,
+              "gamma": 0.1,
+              "f1_macro": 0.8507704366553647
+            }
+          ]
+        }
+      },
+      "internos": [
+        {
+          "centros_ajuste_pre_buffer": 25792,
+          "retirados_buffer": 0,
+          "centros_ajuste_pre_mcd": 14990,
+          "centros_ajuste_post_mcd": 12413,
+          "centros_ajuste_modelo": 4962,
+          "centros_prueba_preseleccion": 15069,
+          "centros_prueba_evaluables": 7500,
+          "distancia_minima_m": 408.0441152620633,
+          "prueba_migracion_solo_otsu": [
+            "P2001 Urbano",
+            "P2001 Cultivo",
+            "P2025 Urbano",
+            "P2025 Cultivo"
+          ],
+          "sitios_prueba": [
+            "P1986_005",
+            "P1986_006",
+            "P1986_009",
+            "P1986_012",
+            "P1986_016",
+            "P1986_025",
+            "P1986_027",
+            "P1986_030",
+            "P1986_031",
+            "P1986_032",
+            "P1986_037",
+            "P1986_040",
+            "P1986_045",
+            "P1986_048",
+            "P1986_051",
+            "P1986_055",
+            "P1986_059",
+            "P1986_060",
+            "P1986_066",
+            "P1986_071",
+            "P1986_072",
+            "P1986_075",
+            "P1986_076",
+            "P1986_080",
+            "P1986_081",
+            "P1986_085",
+            "P1986_092",
+            "P1986_096",
+            "P1986_102",
+            "P1986_104",
+            "P1986_107"
+          ],
+          "sitios_ajuste_por_clase": {
+            "1": 32,
+            "2": 7,
+            "3": 5,
+            "4": 11,
+            "5": 0,
+            "6": 0
+          },
+          "sitios_prueba_por_clase": {
+            "1": 16,
+            "2": 5,
+            "3": 3,
+            "4": 7,
+            "5": 1,
+            "6": 1
+          }
+        },
+        {
+          "centros_ajuste_pre_buffer": 27958,
+          "retirados_buffer": 0,
+          "centros_ajuste_pre_mcd": 14548,
+          "centros_ajuste_post_mcd": 12165,
+          "centros_ajuste_modelo": 5559,
+          "centros_prueba_preseleccion": 12903,
+          "centros_prueba_evaluables": 8199,
+          "distancia_minima_m": 450.0,
+          "prueba_migracion_solo_otsu": [],
+          "sitios_prueba": [
+            "P1986_003",
+            "P1986_015",
+            "P1986_018",
+            "P1986_022",
+            "P1986_029",
+            "P1986_033",
+            "P1986_034",
+            "P1986_035",
+            "P1986_038",
+            "P1986_043",
+            "P1986_046",
+            "P1986_050",
+            "P1986_057",
+            "P1986_058",
+            "P1986_067",
+            "P1986_069",
+            "P1986_074",
+            "P1986_078",
+            "P1986_084",
+            "P1986_087",
+            "P1986_090",
+            "P1986_091",
+            "P1986_095",
+            "P1986_098",
+            "P1986_100",
+            "P1986_101",
+            "P1986_103"
+          ],
+          "sitios_ajuste_por_clase": {
+            "1": 32,
+            "2": 9,
+            "3": 5,
+            "4": 14,
+            "5": 1,
+            "6": 1
+          },
+          "sitios_prueba_por_clase": {
+            "1": 17,
+            "2": 3,
+            "3": 2,
+            "4": 4,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "centros_ajuste_pre_buffer": 27972,
+          "retirados_buffer": 0,
+          "centros_ajuste_pre_mcd": 15885,
+          "centros_ajuste_post_mcd": 12958,
+          "centros_ajuste_modelo": 5588,
+          "centros_prueba_preseleccion": 12889,
+          "centros_prueba_evaluables": 6910,
+          "distancia_minima_m": 408.0441152620633,
+          "prueba_migracion_solo_otsu": [],
+          "sitios_prueba": [
+            "P1986_002",
+            "P1986_004",
+            "P1986_007",
+            "P1986_008",
+            "P1986_010",
+            "P1986_019",
+            "P1986_020",
+            "P1986_021",
+            "P1986_023",
+            "P1986_026",
+            "P1986_028",
+            "P1986_036",
+            "P1986_039",
+            "P1986_044",
+            "P1986_047",
+            "P1986_049",
+            "P1986_052",
+            "P1986_053",
+            "P1986_061",
+            "P1986_062",
+            "P1986_064",
+            "P1986_065",
+            "P1986_073",
+            "P1986_077",
+            "P1986_082",
+            "P1986_089",
+            "P1986_093",
+            "P1986_094",
+            "P1986_097"
+          ],
+          "sitios_ajuste_por_clase": {
+            "1": 32,
+            "2": 8,
+            "3": 5,
+            "4": 11,
+            "5": 1,
+            "6": 1
+          },
+          "sitios_prueba_por_clase": {
+            "1": 16,
+            "2": 4,
+            "3": 3,
+            "4": 7,
+            "5": 0,
+            "6": 0
+          }
+        }
+      ]
+    },
+    {
+      "centros_ajuste_pre_buffer": 38835,
+      "retirados_buffer": 0,
+      "centros_ajuste_pre_mcd": 23814,
+      "centros_ajuste_post_mcd": 19643,
+      "centros_ajuste_modelo": 5908,
+      "centros_prueba_preseleccion": 11727,
+      "centros_prueba_evaluables": 5601,
+      "distancia_minima_m": 371.07950630558946,
+      "prueba_migracion_solo_otsu": [
+        "P2001 Urbano",
+        "P2001 Cultivo",
+        "P2025 Urbano",
+        "P2025 Cultivo"
+      ],
+      "sitios_prueba": [
+        "P1986_002",
+        "P1986_005",
+        "P1986_007",
+        "P1986_008",
+        "P1986_023",
+        "P1986_026",
+        "P1986_032",
+        "P1986_034",
+        "P1986_037",
+        "P1986_039",
+        "P1986_047",
+        "P1986_049",
+        "P1986_053",
+        "P1986_059",
+        "P1986_060",
+        "P1986_065",
+        "P1986_071",
+        "P1986_072",
+        "P1986_073",
+        "P1986_076",
+        "P1986_082",
+        "P1986_094",
+        "P1986_101",
+        "P1986_102",
+        "P1986_103"
+      ],
+      "sitios_ajuste_por_clase": {
+        "1": 48,
+        "2": 7,
+        "3": 6,
+        "4": 17,
+        "5": 0,
+        "6": 0
+      },
+      "sitios_prueba_por_clase": {
+        "1": 12,
+        "2": 5,
+        "3": 3,
+        "4": 6,
+        "5": 1,
+        "6": 1
+      },
+      "pliegue": 3,
+      "seleccion": {
+        "espectral": {
+          "C": 100,
+          "gamma": 0.1,
+          "f1_macro_interno": 0.7149905246467912,
+          "rejilla": [
+            {
+              "C": 1,
+              "gamma": "scale",
+              "f1_macro": 0.7102326992565415
+            },
+            {
+              "C": 1,
+              "gamma": 0.01,
+              "f1_macro": 0.7128919236238903
+            },
+            {
+              "C": 1,
+              "gamma": 0.1,
+              "f1_macro": 0.7105738080141565
+            },
+            {
+              "C": 10,
+              "gamma": "scale",
+              "f1_macro": 0.7038159358802001
+            },
+            {
+              "C": 10,
+              "gamma": 0.01,
+              "f1_macro": 0.7081200592930738
+            },
+            {
+              "C": 10,
+              "gamma": 0.1,
+              "f1_macro": 0.7043991186432722
+            },
+            {
+              "C": 100,
+              "gamma": "scale",
+              "f1_macro": 0.714200890953276
+            },
+            {
+              "C": 100,
+              "gamma": 0.01,
+              "f1_macro": 0.7083738165041756
+            },
+            {
+              "C": 100,
+              "gamma": 0.1,
+              "f1_macro": 0.7149905246467912
+            }
+          ]
+        },
+        "topo": {
+          "C": 100,
+          "gamma": "scale",
+          "f1_macro_interno": 0.8757155390546482,
+          "rejilla": [
+            {
+              "C": 1,
+              "gamma": "scale",
+              "f1_macro": 0.8343202040445314
+            },
+            {
+              "C": 1,
+              "gamma": 0.01,
+              "f1_macro": 0.8043088153169563
+            },
+            {
+              "C": 1,
+              "gamma": 0.1,
+              "f1_macro": 0.845646578073999
+            },
+            {
+              "C": 10,
+              "gamma": "scale",
+              "f1_macro": 0.8628219468555696
+            },
+            {
+              "C": 10,
+              "gamma": 0.01,
+              "f1_macro": 0.8280412635819685
+            },
+            {
+              "C": 10,
+              "gamma": 0.1,
+              "f1_macro": 0.8687374543320768
+            },
+            {
+              "C": 100,
+              "gamma": "scale",
+              "f1_macro": 0.8757155390546482
+            },
+            {
+              "C": 100,
+              "gamma": 0.01,
+              "f1_macro": 0.8526611466566666
+            },
+            {
+              "C": 100,
+              "gamma": 0.1,
+              "f1_macro": 0.8707463535376797
+            }
+          ]
+        }
+      },
+      "internos": [
+        {
+          "centros_ajuste_pre_buffer": 26003,
+          "retirados_buffer": 0,
+          "centros_ajuste_pre_mcd": 16162,
+          "centros_ajuste_post_mcd": 13128,
+          "centros_ajuste_modelo": 4921,
+          "centros_prueba_preseleccion": 12832,
+          "centros_prueba_evaluables": 7742,
+          "distancia_minima_m": 403.6087214122113,
+          "prueba_migracion_solo_otsu": [],
+          "sitios_prueba": [
+            "P1986_006",
+            "P1986_013",
+            "P1986_014",
+            "P1986_017",
+            "P1986_025",
+            "P1986_029",
+            "P1986_035",
+            "P1986_036",
+            "P1986_040",
+            "P1986_042",
+            "P1986_050",
+            "P1986_056",
+            "P1986_062",
+            "P1986_063",
+            "P1986_064",
+            "P1986_066",
+            "P1986_083",
+            "P1986_086",
+            "P1986_087",
+            "P1986_091",
+            "P1986_095",
+            "P1986_096",
+            "P1986_097",
+            "P1986_105",
+            "P1986_107"
+          ],
+          "sitios_ajuste_por_clase": {
+            "1": 32,
+            "2": 8,
+            "3": 5,
+            "4": 11,
+            "5": 0,
+            "6": 0
+          },
+          "sitios_prueba_por_clase": {
+            "1": 16,
+            "2": 3,
+            "3": 1,
+            "4": 6,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "centros_ajuste_pre_buffer": 25965,
+          "retirados_buffer": 0,
+          "centros_ajuste_pre_mcd": 15579,
+          "centros_ajuste_post_mcd": 13086,
+          "centros_ajuste_modelo": 4872,
+          "centros_prueba_preseleccion": 12870,
+          "centros_prueba_evaluables": 8181,
+          "distancia_minima_m": 403.6087214122113,
+          "prueba_migracion_solo_otsu": [],
+          "sitios_prueba": [
+            "P1986_001",
+            "P1986_009",
+            "P1986_016",
+            "P1986_020",
+            "P1986_021",
+            "P1986_022",
+            "P1986_027",
+            "P1986_028",
+            "P1986_030",
+            "P1986_031",
+            "P1986_033",
+            "P1986_041",
+            "P1986_043",
+            "P1986_046",
+            "P1986_048",
+            "P1986_052",
+            "P1986_057",
+            "P1986_058",
+            "P1986_068",
+            "P1986_074",
+            "P1986_075",
+            "P1986_078",
+            "P1986_084",
+            "P1986_085",
+            "P1986_088",
+            "P1986_092",
+            "P1986_099",
+            "P1986_104"
+          ],
+          "sitios_ajuste_por_clase": {
+            "1": 32,
+            "2": 5,
+            "3": 3,
+            "4": 13,
+            "5": 0,
+            "6": 0
+          },
+          "sitios_prueba_por_clase": {
+            "1": 17,
+            "2": 4,
+            "3": 3,
+            "4": 4,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "centros_ajuste_pre_buffer": 25702,
+          "retirados_buffer": 0,
+          "centros_ajuste_pre_mcd": 15883,
+          "centros_ajuste_post_mcd": 12685,
+          "centros_ajuste_modelo": 4905,
+          "centros_prueba_preseleccion": 13133,
+          "centros_prueba_evaluables": 7773,
+          "distancia_minima_m": 349.85711369071805,
+          "prueba_migracion_solo_otsu": [],
+          "sitios_prueba": [
+            "P1986_003",
+            "P1986_004",
+            "P1986_010",
+            "P1986_011",
+            "P1986_012",
+            "P1986_015",
+            "P1986_018",
+            "P1986_019",
+            "P1986_024",
+            "P1986_038",
+            "P1986_044",
+            "P1986_045",
+            "P1986_051",
+            "P1986_054",
+            "P1986_055",
+            "P1986_061",
+            "P1986_067",
+            "P1986_069",
+            "P1986_070",
+            "P1986_077",
+            "P1986_079",
+            "P1986_080",
+            "P1986_081",
+            "P1986_089",
+            "P1986_090",
+            "P1986_093",
+            "P1986_098",
+            "P1986_100",
+            "P1986_106",
+            "P1986_108",
+            "P1986_109"
+          ],
+          "sitios_ajuste_por_clase": {
+            "1": 32,
+            "2": 4,
+            "3": 4,
+            "4": 10,
+            "5": 0,
+            "6": 0
+          },
+          "sitios_prueba_por_clase": {
+            "1": 17,
+            "2": 4,
+            "3": 2,
+            "4": 7,
+            "5": 0,
+            "6": 0
+          }
+        }
+      ]
+    },
+    {
+      "centros_ajuste_pre_buffer": 40929,
+      "retirados_buffer": 0,
+      "centros_ajuste_pre_mcd": 22852,
+      "centros_ajuste_post_mcd": 18286,
+      "centros_ajuste_modelo": 6750,
+      "centros_prueba_preseleccion": 9633,
+      "centros_prueba_evaluables": 6584,
+      "distancia_minima_m": 375.89892258425004,
+      "prueba_migracion_solo_otsu": [],
+      "sitios_prueba": [
+        "P1986_003",
+        "P1986_009",
+        "P1986_012",
+        "P1986_015",
+        "P1986_016",
+        "P1986_019",
+        "P1986_021",
+        "P1986_025",
+        "P1986_036",
+        "P1986_043",
+        "P1986_051",
+        "P1986_057",
+        "P1986_062",
+        "P1986_074",
+        "P1986_075",
+        "P1986_095",
+        "P1986_098",
+        "P1986_100",
+        "P1986_104"
+      ],
+      "sitios_ajuste_por_clase": {
+        "1": 48,
+        "2": 15,
+        "3": 5,
+        "4": 21,
+        "5": 1,
+        "6": 1
+      },
+      "sitios_prueba_por_clase": {
+        "1": 13,
+        "2": 1,
+        "3": 3,
+        "4": 2,
+        "5": 0,
+        "6": 0
+      },
+      "pliegue": 4,
+      "seleccion": {
+        "espectral": {
+          "C": 1,
+          "gamma": 0.01,
+          "f1_macro_interno": 0.6996975502679259,
+          "rejilla": [
+            {
+              "C": 1,
+              "gamma": "scale",
+              "f1_macro": 0.685836804167465
+            },
+            {
+              "C": 1,
+              "gamma": 0.01,
+              "f1_macro": 0.6996975502679259
+            },
+            {
+              "C": 1,
+              "gamma": 0.1,
+              "f1_macro": 0.6846017506006302
+            },
+            {
+              "C": 10,
+              "gamma": "scale",
+              "f1_macro": 0.682433079768533
+            },
+            {
+              "C": 10,
+              "gamma": 0.01,
+              "f1_macro": 0.6844792044281476
+            },
+            {
+              "C": 10,
+              "gamma": 0.1,
+              "f1_macro": 0.6816196154132185
+            },
+            {
+              "C": 100,
+              "gamma": "scale",
+              "f1_macro": 0.6747379705004501
+            },
+            {
+              "C": 100,
+              "gamma": 0.01,
+              "f1_macro": 0.6782947435426714
+            },
+            {
+              "C": 100,
+              "gamma": 0.1,
+              "f1_macro": 0.6742574238002824
+            }
+          ]
+        },
+        "topo": {
+          "C": 100,
+          "gamma": 0.1,
+          "f1_macro_interno": 0.8531949627343426,
+          "rejilla": [
+            {
+              "C": 1,
+              "gamma": "scale",
+              "f1_macro": 0.7726284170931341
+            },
+            {
+              "C": 1,
+              "gamma": 0.01,
+              "f1_macro": 0.740607330384685
+            },
+            {
+              "C": 1,
+              "gamma": 0.1,
+              "f1_macro": 0.7848999757409097
+            },
+            {
+              "C": 10,
+              "gamma": "scale",
+              "f1_macro": 0.8267755797971699
+            },
+            {
+              "C": 10,
+              "gamma": 0.01,
+              "f1_macro": 0.762332200480279
+            },
+            {
+              "C": 10,
+              "gamma": 0.1,
+              "f1_macro": 0.8378726020457932
+            },
+            {
+              "C": 100,
+              "gamma": "scale",
+              "f1_macro": 0.8432198158556584
+            },
+            {
+              "C": 100,
+              "gamma": 0.01,
+              "f1_macro": 0.8055837278296362
+            },
+            {
+              "C": 100,
+              "gamma": 0.1,
+              "f1_macro": 0.8531949627343426
+            }
+          ]
+        }
+      },
+      "internos": [
+        {
+          "centros_ajuste_pre_buffer": 25756,
+          "retirados_buffer": 0,
+          "centros_ajuste_pre_mcd": 14973,
+          "centros_ajuste_post_mcd": 11787,
+          "centros_ajuste_modelo": 4920,
+          "centros_prueba_preseleccion": 15173,
+          "centros_prueba_evaluables": 7659,
+          "distancia_minima_m": 335.4101966249685,
+          "prueba_migracion_solo_otsu": [
+            "P2001 Urbano",
+            "P2001 Cultivo",
+            "P2025 Urbano",
+            "P2025 Cultivo"
+          ],
+          "sitios_prueba": [
+            "P1986_002",
+            "P1986_004",
+            "P1986_005",
+            "P1986_006",
+            "P1986_014",
+            "P1986_024",
+            "P1986_030",
+            "P1986_034",
+            "P1986_037",
+            "P1986_039",
+            "P1986_042",
+            "P1986_046",
+            "P1986_048",
+            "P1986_049",
+            "P1986_054",
+            "P1986_055",
+            "P1986_059",
+            "P1986_060",
+            "P1986_072",
+            "P1986_077",
+            "P1986_079",
+            "P1986_080",
+            "P1986_082",
+            "P1986_086",
+            "P1986_087",
+            "P1986_090",
+            "P1986_091",
+            "P1986_092",
+            "P1986_103",
+            "P1986_108",
+            "P1986_109"
+          ],
+          "sitios_ajuste_por_clase": {
+            "1": 33,
+            "2": 9,
+            "3": 4,
+            "4": 14,
+            "5": 0,
+            "6": 0
+          },
+          "sitios_prueba_por_clase": {
+            "1": 16,
+            "2": 6,
+            "3": 2,
+            "4": 7,
+            "5": 1,
+            "6": 1
+          }
+        },
+        {
+          "centros_ajuste_pre_buffer": 28049,
+          "retirados_buffer": 0,
+          "centros_ajuste_pre_mcd": 14690,
+          "centros_ajuste_post_mcd": 11443,
+          "centros_ajuste_modelo": 5775,
+          "centros_prueba_preseleccion": 12880,
+          "centros_prueba_evaluables": 8028,
+          "distancia_minima_m": 408.0441152620633,
+          "prueba_migracion_solo_otsu": [],
+          "sitios_prueba": [
+            "P1986_001",
+            "P1986_013",
+            "P1986_017",
+            "P1986_027",
+            "P1986_028",
+            "P1986_031",
+            "P1986_032",
+            "P1986_033",
+            "P1986_035",
+            "P1986_040",
+            "P1986_041",
+            "P1986_050",
+            "P1986_053",
+            "P1986_056",
+            "P1986_063",
+            "P1986_065",
+            "P1986_067",
+            "P1986_069",
+            "P1986_071",
+            "P1986_078",
+            "P1986_081",
+            "P1986_084",
+            "P1986_085",
+            "P1986_094",
+            "P1986_096",
+            "P1986_099",
+            "P1986_101",
+            "P1986_105"
+          ],
+          "sitios_ajuste_por_clase": {
+            "1": 33,
+            "2": 11,
+            "3": 4,
+            "4": 15,
+            "5": 1,
+            "6": 1
+          },
+          "sitios_prueba_por_clase": {
+            "1": 16,
+            "2": 4,
+            "3": 2,
+            "4": 6,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "centros_ajuste_pre_buffer": 28053,
+          "retirados_buffer": 0,
+          "centros_ajuste_pre_mcd": 15975,
+          "centros_ajuste_post_mcd": 13077,
+          "centros_ajuste_modelo": 5728,
+          "centros_prueba_preseleccion": 12876,
+          "centros_prueba_evaluables": 6988,
+          "distancia_minima_m": 379.4733192202055,
+          "prueba_migracion_solo_otsu": [],
+          "sitios_prueba": [
+            "P1986_007",
+            "P1986_008",
+            "P1986_010",
+            "P1986_011",
+            "P1986_018",
+            "P1986_020",
+            "P1986_022",
+            "P1986_023",
+            "P1986_026",
+            "P1986_029",
+            "P1986_038",
+            "P1986_044",
+            "P1986_045",
+            "P1986_047",
+            "P1986_052",
+            "P1986_058",
+            "P1986_061",
+            "P1986_064",
+            "P1986_066",
+            "P1986_068",
+            "P1986_070",
+            "P1986_073",
+            "P1986_076",
+            "P1986_083",
+            "P1986_088",
+            "P1986_089",
+            "P1986_093",
+            "P1986_097",
+            "P1986_102",
+            "P1986_106",
+            "P1986_107"
+          ],
+          "sitios_ajuste_por_clase": {
+            "1": 31,
+            "2": 10,
+            "3": 4,
+            "4": 13,
+            "5": 1,
+            "6": 1
+          },
+          "sitios_prueba_por_clase": {
+            "1": 17,
+            "2": 5,
+            "3": 2,
+            "4": 8,
+            "5": 0,
+            "6": 0
+          }
+        }
+      ]
+    },
+    {
+      "centros_ajuste_pre_buffer": 40845,
+      "retirados_buffer": 0,
+      "centros_ajuste_pre_mcd": 24373,
+      "centros_ajuste_post_mcd": 19283,
+      "centros_ajuste_modelo": 6672,
+      "centros_prueba_preseleccion": 9717,
+      "centros_prueba_evaluables": 4688,
+      "distancia_minima_m": 390.0,
+      "prueba_migracion_solo_otsu": [],
+      "sitios_prueba": [
+        "P1986_010",
+        "P1986_018",
+        "P1986_022",
+        "P1986_028",
+        "P1986_029",
+        "P1986_030",
+        "P1986_038",
+        "P1986_040",
+        "P1986_045",
+        "P1986_046",
+        "P1986_052",
+        "P1986_055",
+        "P1986_067",
+        "P1986_077",
+        "P1986_080",
+        "P1986_081",
+        "P1986_084",
+        "P1986_085",
+        "P1986_091",
+        "P1986_092",
+        "P1986_093",
+        "P1986_097"
+      ],
+      "sitios_ajuste_por_clase": {
+        "1": 48,
+        "2": 12,
+        "3": 8,
+        "4": 18,
+        "5": 1,
+        "6": 1
+      },
+      "sitios_prueba_por_clase": {
+        "1": 12,
+        "2": 4,
+        "3": 1,
+        "4": 5,
+        "5": 0,
+        "6": 0
+      },
+      "pliegue": 5,
+      "seleccion": {
+        "espectral": {
+          "C": 1,
+          "gamma": 0.01,
+          "f1_macro_interno": 0.7018271098143708,
+          "rejilla": [
+            {
+              "C": 1,
+              "gamma": "scale",
+              "f1_macro": 0.6778538784940241
+            },
+            {
+              "C": 1,
+              "gamma": 0.01,
+              "f1_macro": 0.7018271098143708
+            },
+            {
+              "C": 1,
+              "gamma": 0.1,
+              "f1_macro": 0.6789165480402484
+            },
+            {
+              "C": 10,
+              "gamma": "scale",
+              "f1_macro": 0.6776296730242061
+            },
+            {
+              "C": 10,
+              "gamma": 0.01,
+              "f1_macro": 0.6763417453369815
+            },
+            {
+              "C": 10,
+              "gamma": 0.1,
+              "f1_macro": 0.6784039546237288
+            },
+            {
+              "C": 100,
+              "gamma": "scale",
+              "f1_macro": 0.6798262796600931
+            },
+            {
+              "C": 100,
+              "gamma": 0.01,
+              "f1_macro": 0.6715816978125116
+            },
+            {
+              "C": 100,
+              "gamma": 0.1,
+              "f1_macro": 0.6795093498165975
+            }
+          ]
+        },
+        "topo": {
+          "C": 100,
+          "gamma": "scale",
+          "f1_macro_interno": 0.8393857793193747,
+          "rejilla": [
+            {
+              "C": 1,
+              "gamma": "scale",
+              "f1_macro": 0.7762441638880113
+            },
+            {
+              "C": 1,
+              "gamma": 0.01,
+              "f1_macro": 0.7408158507943836
+            },
+            {
+              "C": 1,
+              "gamma": 0.1,
+              "f1_macro": 0.7853988182924694
+            },
+            {
+              "C": 10,
+              "gamma": "scale",
+              "f1_macro": 0.8109427718800102
+            },
+            {
+              "C": 10,
+              "gamma": 0.01,
+              "f1_macro": 0.7603003758483742
+            },
+            {
+              "C": 10,
+              "gamma": 0.1,
+              "f1_macro": 0.81955115371761
+            },
+            {
+              "C": 100,
+              "gamma": "scale",
+              "f1_macro": 0.8393857793193747
+            },
+            {
+              "C": 100,
+              "gamma": 0.01,
+              "f1_macro": 0.7909070745081379
+            },
+            {
+              "C": 100,
+              "gamma": 0.1,
+              "f1_macro": 0.8371580967898186
+            }
+          ]
+        }
+      },
+      "internos": [
+        {
+          "centros_ajuste_pre_buffer": 27959,
+          "retirados_buffer": 0,
+          "centros_ajuste_pre_mcd": 16628,
+          "centros_ajuste_post_mcd": 12457,
+          "centros_ajuste_modelo": 5637,
+          "centros_prueba_preseleccion": 12886,
+          "centros_prueba_evaluables": 7388,
+          "distancia_minima_m": 424.26406871192853,
+          "prueba_migracion_solo_otsu": [],
+          "sitios_prueba": [
+            "P1986_002",
+            "P1986_006",
+            "P1986_009",
+            "P1986_014",
+            "P1986_017",
+            "P1986_024",
+            "P1986_031",
+            "P1986_032",
+            "P1986_033",
+            "P1986_035",
+            "P1986_041",
+            "P1986_044",
+            "P1986_050",
+            "P1986_057",
+            "P1986_058",
+            "P1986_068",
+            "P1986_071",
+            "P1986_074",
+            "P1986_078",
+            "P1986_086",
+            "P1986_090",
+            "P1986_095",
+            "P1986_099",
+            "P1986_101",
+            "P1986_104",
+            "P1986_108"
+          ],
+          "sitios_ajuste_por_clase": {
+            "1": 32,
+            "2": 8,
+            "3": 5,
+            "4": 14,
+            "5": 1,
+            "6": 1
+          },
+          "sitios_prueba_por_clase": {
+            "1": 17,
+            "2": 4,
+            "3": 2,
+            "4": 4,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "centros_ajuste_pre_buffer": 27915,
+          "retirados_buffer": 0,
+          "centros_ajuste_pre_mcd": 16233,
+          "centros_ajuste_post_mcd": 13837,
+          "centros_ajuste_modelo": 5717,
+          "centros_prueba_preseleccion": 12930,
+          "centros_prueba_evaluables": 8228,
+          "distancia_minima_m": 366.1966684720111,
+          "prueba_migracion_solo_otsu": [],
+          "sitios_prueba": [
+            "P1986_003",
+            "P1986_004",
+            "P1986_007",
+            "P1986_008",
+            "P1986_013",
+            "P1986_016",
+            "P1986_021",
+            "P1986_023",
+            "P1986_025",
+            "P1986_026",
+            "P1986_027",
+            "P1986_034",
+            "P1986_039",
+            "P1986_043",
+            "P1986_048",
+            "P1986_053",
+            "P1986_054",
+            "P1986_059",
+            "P1986_060",
+            "P1986_061",
+            "P1986_065",
+            "P1986_070",
+            "P1986_073",
+            "P1986_076",
+            "P1986_079",
+            "P1986_082",
+            "P1986_088",
+            "P1986_098",
+            "P1986_100",
+            "P1986_105",
+            "P1986_106"
+          ],
+          "sitios_ajuste_por_clase": {
+            "1": 32,
+            "2": 8,
+            "3": 5,
+            "4": 10,
+            "5": 1,
+            "6": 1
+          },
+          "sitios_prueba_por_clase": {
+            "1": 17,
+            "2": 4,
+            "3": 3,
+            "4": 8,
+            "5": 0,
+            "6": 0
+          }
+        },
+        {
+          "centros_ajuste_pre_buffer": 25816,
+          "retirados_buffer": 0,
+          "centros_ajuste_pre_mcd": 15778,
+          "centros_ajuste_post_mcd": 12139,
+          "centros_ajuste_modelo": 4918,
+          "centros_prueba_preseleccion": 15029,
+          "centros_prueba_evaluables": 8610,
+          "distancia_minima_m": 335.4101966249685,
+          "prueba_migracion_solo_otsu": [
+            "P2001 Urbano",
+            "P2001 Cultivo",
+            "P2025 Urbano",
+            "P2025 Cultivo"
+          ],
+          "sitios_prueba": [
+            "P1986_001",
+            "P1986_005",
+            "P1986_011",
+            "P1986_012",
+            "P1986_015",
+            "P1986_019",
+            "P1986_020",
+            "P1986_036",
+            "P1986_037",
+            "P1986_042",
+            "P1986_047",
+            "P1986_049",
+            "P1986_051",
+            "P1986_056",
+            "P1986_062",
+            "P1986_063",
+            "P1986_064",
+            "P1986_066",
+            "P1986_069",
+            "P1986_072",
+            "P1986_075",
+            "P1986_083",
+            "P1986_087",
+            "P1986_089",
+            "P1986_094",
+            "P1986_096",
+            "P1986_102",
+            "P1986_103",
+            "P1986_107",
+            "P1986_109"
+          ],
+          "sitios_ajuste_por_clase": {
+            "1": 32,
+            "2": 7,
+            "3": 5,
+            "4": 12,
+            "5": 0,
+            "6": 0
+          },
+          "sitios_prueba_por_clase": {
+            "1": 16,
+            "2": 4,
+            "3": 3,
+            "4": 6,
+            "5": 1,
+            "6": 1
+          }
+        }
+      ]
+    }
+  ],
+  "ajuste_final": {
+    "espectral": {
+      "C": 100,
+      "gamma": "scale",
+      "f1_macro_interno": 0.7100823471551889,
+      "rejilla": [
+        {
+          "C": 1,
+          "gamma": "scale",
+          "f1_macro": 0.7028895318428703
+        },
+        {
+          "C": 1,
+          "gamma": 0.01,
+          "f1_macro": 0.70636026060609
+        },
+        {
+          "C": 1,
+          "gamma": 0.1,
+          "f1_macro": 0.7036674449228336
+        },
+        {
+          "C": 10,
+          "gamma": "scale",
+          "f1_macro": 0.7055485432833118
+        },
+        {
+          "C": 10,
+          "gamma": 0.01,
+          "f1_macro": 0.6986861385036625
+        },
+        {
+          "C": 10,
+          "gamma": 0.1,
+          "f1_macro": 0.7060925975090105
+        },
+        {
+          "C": 100,
+          "gamma": "scale",
+          "f1_macro": 0.7100823471551889
+        },
+        {
+          "C": 100,
+          "gamma": 0.01,
+          "f1_macro": 0.6984039943537969
+        },
+        {
+          "C": 100,
+          "gamma": 0.1,
+          "f1_macro": 0.7096490202709202
+        }
+      ]
+    },
+    "topo": {
+      "C": 100,
+      "gamma": 0.1,
+      "f1_macro_interno": 0.8369398849547842,
+      "rejilla": [
+        {
+          "C": 1,
+          "gamma": "scale",
+          "f1_macro": 0.7957737013756236
+        },
+        {
+          "C": 1,
+          "gamma": 0.01,
+          "f1_macro": 0.7612853156552238
+        },
+        {
+          "C": 1,
+          "gamma": 0.1,
+          "f1_macro": 0.8009600649919411
+        },
+        {
+          "C": 10,
+          "gamma": "scale",
+          "f1_macro": 0.8238579879346462
+        },
+        {
+          "C": 10,
+          "gamma": 0.01,
+          "f1_macro": 0.7842580689229444
+        },
+        {
+          "C": 10,
+          "gamma": 0.1,
+          "f1_macro": 0.8319279781359473
+        },
+        {
+          "C": 100,
+          "gamma": "scale",
+          "f1_macro": 0.836789545766997
+        },
+        {
+          "C": 100,
+          "gamma": 0.01,
+          "f1_macro": 0.8155916623933633
+        },
+        {
+          "C": 100,
+          "gamma": 0.1,
+          "f1_macro": 0.8369398849547842
+        }
+      ]
+    }
+  },
+  "internos_ajuste_final": [
+    {
+      "centros_ajuste_pre_buffer": 34430,
+      "retirados_buffer": 0,
+      "centros_ajuste_pre_mcd": 20001,
+      "centros_ajuste_post_mcd": 16216,
+      "centros_ajuste_modelo": 6190,
+      "centros_prueba_preseleccion": 16132,
+      "centros_prueba_evaluables": 9169,
+      "distancia_minima_m": 375.89892258425004,
+      "prueba_migracion_solo_otsu": [],
+      "sitios_prueba": [
+        "P1986_006",
+        "P1986_007",
+        "P1986_009",
+        "P1986_017",
+        "P1986_021",
+        "P1986_025",
+        "P1986_028",
+        "P1986_029",
+        "P1986_036",
+        "P1986_039",
+        "P1986_044",
+        "P1986_049",
+        "P1986_052",
+        "P1986_056",
+        "P1986_059",
+        "P1986_060",
+        "P1986_063",
+        "P1986_065",
+        "P1986_069",
+        "P1986_070",
+        "P1986_072",
+        "P1986_078",
+        "P1986_079",
+        "P1986_081",
+        "P1986_084",
+        "P1986_085",
+        "P1986_086",
+        "P1986_087",
+        "P1986_088",
+        "P1986_096",
+        "P1986_097",
+        "P1986_100",
+        "P1986_103",
+        "P1986_104",
+        "P1986_108"
+      ],
+      "sitios_ajuste_por_clase": {
+        "1": 41,
+        "2": 11,
+        "3": 7,
+        "4": 15,
+        "5": 1,
+        "6": 1
+      },
+      "sitios_prueba_por_clase": {
+        "1": 20,
+        "2": 5,
+        "3": 2,
+        "4": 8,
+        "5": 0,
+        "6": 0
+      }
+    },
+    {
+      "centros_ajuste_pre_buffer": 34411,
+      "retirados_buffer": 0,
+      "centros_ajuste_pre_mcd": 19542,
+      "centros_ajuste_post_mcd": 16316,
+      "centros_ajuste_modelo": 6073,
+      "centros_prueba_preseleccion": 16151,
+      "centros_prueba_evaluables": 9980,
+      "distancia_minima_m": 351.14099732158877,
+      "prueba_migracion_solo_otsu": [],
+      "sitios_prueba": [
+        "P1986_001",
+        "P1986_002",
+        "P1986_010",
+        "P1986_012",
+        "P1986_013",
+        "P1986_015",
+        "P1986_016",
+        "P1986_020",
+        "P1986_022",
+        "P1986_023",
+        "P1986_024",
+        "P1986_030",
+        "P1986_032",
+        "P1986_033",
+        "P1986_041",
+        "P1986_043",
+        "P1986_045",
+        "P1986_046",
+        "P1986_050",
+        "P1986_053",
+        "P1986_057",
+        "P1986_058",
+        "P1986_062",
+        "P1986_067",
+        "P1986_071",
+        "P1986_073",
+        "P1986_074",
+        "P1986_075",
+        "P1986_076",
+        "P1986_082",
+        "P1986_089",
+        "P1986_092",
+        "P1986_095",
+        "P1986_099",
+        "P1986_102",
+        "P1986_105",
+        "P1986_109"
+      ],
+      "sitios_ajuste_por_clase": {
+        "1": 40,
+        "2": 11,
+        "3": 4,
+        "4": 17,
+        "5": 1,
+        "6": 1
+      },
+      "sitios_prueba_por_clase": {
+        "1": 21,
+        "2": 5,
+        "3": 5,
+        "4": 6,
+        "5": 0,
+        "6": 0
+      }
+    },
+    {
+      "centros_ajuste_pre_buffer": 32283,
+      "retirados_buffer": 0,
+      "centros_ajuste_pre_mcd": 19250,
+      "centros_ajuste_post_mcd": 15053,
+      "centros_ajuste_modelo": 5443,
+      "centros_prueba_preseleccion": 18279,
+      "centros_prueba_evaluables": 10128,
+      "distancia_minima_m": 402.49223594996215,
+      "prueba_migracion_solo_otsu": [
+        "P2001 Urbano",
+        "P2001 Cultivo",
+        "P2025 Urbano",
+        "P2025 Cultivo"
+      ],
+      "sitios_prueba": [
+        "P1986_003",
+        "P1986_004",
+        "P1986_005",
+        "P1986_008",
+        "P1986_011",
+        "P1986_014",
+        "P1986_018",
+        "P1986_019",
+        "P1986_026",
+        "P1986_027",
+        "P1986_031",
+        "P1986_034",
+        "P1986_035",
+        "P1986_037",
+        "P1986_038",
+        "P1986_040",
+        "P1986_042",
+        "P1986_047",
+        "P1986_048",
+        "P1986_051",
+        "P1986_054",
+        "P1986_055",
+        "P1986_061",
+        "P1986_064",
+        "P1986_066",
+        "P1986_068",
+        "P1986_077",
+        "P1986_080",
+        "P1986_083",
+        "P1986_090",
+        "P1986_091",
+        "P1986_093",
+        "P1986_094",
+        "P1986_098",
+        "P1986_101",
+        "P1986_106",
+        "P1986_107"
+      ],
+      "sitios_ajuste_por_clase": {
+        "1": 39,
+        "2": 10,
+        "3": 7,
+        "4": 14,
+        "5": 0,
+        "6": 0
+      },
+      "sitios_prueba_por_clase": {
+        "1": 21,
+        "2": 6,
+        "3": 2,
+        "4": 9,
+        "5": 1,
+        "6": 1
+      }
+    }
+  ],
+  "metricas": {
+    "espectral": {
+      "todas": {
+        "exactitud_global": 0.8690330060010911,
+        "kappa": 0.6457097751229484,
+        "f1_macro": 0.45548538367184327,
+        "n_oof": 29328
+      },
+      "estimables": {
+        "exactitud_global": 0.8998375935602316,
+        "kappa": 0.6944961501092193,
+        "f1_macro": 0.7185193011256937,
+        "n_oof": 28324
+      },
+      "1": {
+        "nombre": "Bosque",
+        "sitios_prueba": 62,
+        "estado": "estimable",
+        "f1": 0.9442709688611328,
+        "exactitud_productor": 0.8969679492461069,
+        "exactitud_usuario": 0.9968409486310778
+      },
+      "2": {
+        "nombre": "Agua",
+        "sitios_prueba": 16,
+        "estado": "estimable",
+        "f1": 0.23107569721115537,
+        "exactitud_productor": 0.6971153846153846,
+        "exactitud_usuario": 0.1384909264565425
+      },
+      "3": {
+        "nombre": "Páramo",
+        "sitios_prueba": 9,
+        "estado": "estimable",
+        "f1": 0.9123931623931624,
+        "exactitud_productor": 0.9323144104803494,
+        "exactitud_usuario": 0.893305439330544
+      },
+      "4": {
+        "nombre": "Pastos",
+        "sitios_prueba": 23,
+        "estado": "estimable",
+        "f1": 0.6451724735656093,
+        "exactitud_productor": 0.9258706467661691,
+        "exactitud_usuario": 0.4950784783187018
+      },
+      "5": {
+        "nombre": "Urbano",
+        "sitios_prueba": 1,
+        "estado": "no estimable",
+        "f1": null,
+        "exactitud_productor": null,
+        "exactitud_usuario": null
+      },
+      "6": {
+        "nombre": "Cultivo",
+        "sitios_prueba": 1,
+        "estado": "no estimable",
+        "f1": null,
+        "exactitud_productor": null,
+        "exactitud_usuario": null
+      }
+    },
+    "topo": {
+      "todas": {
+        "exactitud_global": 0.9187124931805782,
+        "kappa": 0.7539849829611311,
+        "f1_macro": 0.5343519916580624,
+        "n_oof": 29328
+      },
+      "estimables": {
+        "exactitud_global": 0.9512780680694817,
+        "kappa": 0.831052395675034,
+        "f1_macro": 0.8389450993545425,
+        "n_oof": 28324
+      },
+      "1": {
+        "nombre": "Bosque",
+        "sitios_prueba": 62,
+        "estado": "estimable",
+        "f1": 0.9690634923973165,
+        "exactitud_productor": 0.9491225179204087,
+        "exactitud_usuario": 0.989860365198711
+      },
+      "2": {
+        "nombre": "Agua",
+        "sitios_prueba": 16,
+        "estado": "estimable",
+        "f1": 0.5597014925373134,
+        "exactitud_productor": 0.7211538461538461,
+        "exactitud_usuario": 0.4573170731707317
+      },
+      "3": {
+        "nombre": "Páramo",
+        "sitios_prueba": 9,
+        "estado": "estimable",
+        "f1": 0.989724175229854,
+        "exactitud_productor": 0.9989082969432315,
+        "exactitud_usuario": 0.9807073954983923
+      },
+      "4": {
+        "nombre": "Pastos",
+        "sitios_prueba": 23,
+        "estado": "estimable",
+        "f1": 0.68762278978389,
+        "exactitud_productor": 0.9577114427860697,
+        "exactitud_usuario": 0.5363611033714126
+      },
+      "5": {
+        "nombre": "Urbano",
+        "sitios_prueba": 1,
+        "estado": "no estimable",
+        "f1": null,
+        "exactitud_productor": null,
+        "exactitud_usuario": null
+      },
+      "6": {
+        "nombre": "Cultivo",
+        "sitios_prueba": 1,
+        "estado": "no estimable",
+        "f1": null,
+        "exactitud_productor": null,
+        "exactitud_usuario": null
+      }
+    },
+    "v2": {
+      "todas": {
+        "exactitud_global": 0.9647177419354839,
+        "kappa": 0.9499106651672762,
+        "f1_macro": 0.9308326179263835,
+        "n_oof": 6944
+      },
+      "estimables": {
+        "exactitud_global": 0.9807661225149507,
+        "kappa": 0.9702018434916133,
+        "f1_macro": 0.9878170347525742,
+        "n_oof": 6187
+      },
+      "n_pliegues": 2
+    }
+  },
+  "decision": {
+    "elegida": "topo",
+    "motivo": "Mayor F1 macro de las clases estimables, con diferencia superior a 0,01.",
+    "delta_f1_topo_menos_espectral": 0.1204257982288488,
+    "suma_tasas_alerta": {
+      "espectral": 65.10622260966987,
+      "topo": 13.134405866934785
+    },
+    "tasas_comparadas": [
+      "pct_agua_pendiente_gt30",
+      "pct_paramo_elevacion_lt3000",
+      "pct_cultivo_elevacion_gt3000"
+    ]
+  }
+}

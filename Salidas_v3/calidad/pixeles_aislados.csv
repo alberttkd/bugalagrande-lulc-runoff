@@ -1,0 +1,13 @@
+﻿periodo,variante,mapa,pixeles_aislados,pixeles_validos,fraccion_aislados
+P1986,espectral,bruto,20277,766088,0.02646824
+P1986,espectral,filtrado,4630,766088,0.00604369
+P1986,topo,bruto,6323,766088,0.00825362
+P1986,topo,filtrado,924,766088,0.00120613
+P2001,espectral,bruto,12065,765337,0.01576430
+P2001,espectral,filtrado,2713,765337,0.00354484
+P2001,topo,bruto,6567,765337,0.00858053
+P2001,topo,filtrado,1223,765337,0.00159799
+P2025,espectral,bruto,14824,776375,0.01909387
+P2025,espectral,filtrado,3287,776375,0.00423378
+P2025,topo,bruto,5828,776375,0.00750668
+P2025,topo,filtrado,825,776375,0.00106263

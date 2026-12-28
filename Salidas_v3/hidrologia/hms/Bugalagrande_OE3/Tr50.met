@@ -1,0 +1,91 @@
+Meteorology: Tr50
+     Description: Bloque alterno 24 h, Tr 50
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Version: 4.14
+     Unit System: Metric
+     Set Missing Data to Default: Yes
+     Precipitation Method: Specified Average
+     Air Temperature Method: None
+     Atmospheric Pressure Method: None
+     Dew Point Method: None
+     Wind Speed Method: None
+     Shortwave Radiation Method: None
+     Longwave Radiation Method: None
+     Snowmelt Method: None
+     Evapotranspiration Method: No Evapotranspiration
+     Use Basin Model: CN_1986
+     Use Basin Model: CN_2001
+     Use Basin Model: CN_2025
+     Use Basin Model: CN_2025arm
+     Use Basin Model: CN_2040A
+     Use Basin Model: CN_2040B
+     Use Basin Model: CN_2040C
+     Use Basin Model: CN_2040D
+     Use Basin Model: CNpend_1986
+     Use Basin Model: CNpend_2025
+     Use Basin Model: CNprop_1986
+     Use Basin Model: CNprop_2025
+     Use Basin Model: LagNRCS_1986
+     Use Basin Model: LagNRCS_2025
+End:
+
+Precip Method Parameters: Specified Average
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:03
+     Allow Depth Override: No
+End:
+
+Subbasin: SC06
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:03
+     Gage: SC06_Tr50
+End:
+
+Subbasin: SC07
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:03
+     Gage: SC07_Tr50
+End:
+
+Subbasin: SC04
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:03
+     Gage: SC04_Tr50
+End:
+
+Subbasin: SC05
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:03
+     Gage: SC05_Tr50
+End:
+
+Subbasin: SC02
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:03
+     Gage: SC02_Tr50
+End:
+
+Subbasin: SC03
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:03
+     Gage: SC03_Tr50
+End:
+
+Subbasin: SC01
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:03
+     Gage: SC01_Tr50
+End:
+
+Subbasin: SC08
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:03
+     Gage: SC08_Tr50
+End:
+
+Subbasin: SC09
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:03
+     Gage: SC09_Tr50
+End:

@@ -1,0 +1,5 @@
+﻿tramo,union_aguas_arriba,recibe,union_aguas_abajo,longitud_km,pendiente_mm
+R03,J03_conf,SC01 + SC02,J03_sal,3.6428,0.0258
+R05,J05_conf,SC03 + SC04,J05_sal,7.559,0.0277
+R08,J08_conf,SC05 + SC06,J08_sal,33.6557,0.0196
+R09,J09_conf,SC07 + SC08,J09_sal,27.6511,0.0111

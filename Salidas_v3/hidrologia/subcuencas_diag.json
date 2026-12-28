@@ -1,0 +1,8 @@
+{
+  "A_RED_km2": 5.0,
+  "A_SUB_km2": 40.0,
+  "area_cuenca_dem_km2": 715.1553,
+  "area_estudio_mapas_km2": 704.4651,
+  "IoU_cuenca_dem_vs_mapas": 0.9671189894507901,
+  "n_subcuencas": 9
+}

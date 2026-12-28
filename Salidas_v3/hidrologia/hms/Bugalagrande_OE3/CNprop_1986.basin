@@ -1,0 +1,482 @@
+Basin: CNprop_1986
+     Description: CN de CN2_hsg_propuesta con el mapa 1986
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 12:00:00
+     Version: 4.14
+     Filepath Separator: \
+     Unit System: Metric
+     Missing Flow To Zero: No
+     Enable Flow Ratio: No
+     Compute Local Flow At Junctions: No
+     Unregulated Output Required: No
+
+     Enable Sediment Routing: No
+End:
+
+Subbasin: SC01
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 404315.0
+     Canvas Y: 445495.0
+     Area: 46.9359
+     Downstream: J03_conf
+
+     Discretization: None
+     File: CNprop_1986.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 69.023
+     Initial Abstraction: 22.799
+
+     Transform: SCS
+     Lag: 35.02
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: SC02
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 404375.0
+     Canvas Y: 445525.0
+     Area: 75.9510
+     Downstream: J03_conf
+
+     Discretization: None
+     File: CNprop_1986.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 63.154
+     Initial Abstraction: 29.638
+
+     Transform: SCS
+     Lag: 51.95
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: SC03
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 404555.0
+     Canvas Y: 448675.0
+     Area: 11.3553
+     Downstream: J03_sal
+
+     Discretization: None
+     File: CNprop_1986.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 76.485
+     Initial Abstraction: 15.618
+
+     Transform: SCS
+     Lag: 23.14
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: SC04
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 404555.0
+     Canvas Y: 448705.0
+     Area: 65.1402
+     Downstream: J05_conf
+
+     Discretization: None
+     File: CNprop_1986.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 58.996
+     Initial Abstraction: 35.308
+
+     Transform: SCS
+     Lag: 47.03
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: SC05
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 399755.0
+     Canvas Y: 451705.0
+     Area: 41.7825
+     Downstream: J05_sal
+
+     Discretization: None
+     File: CNprop_1986.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 71.852
+     Initial Abstraction: 19.901
+
+     Transform: SCS
+     Lag: 44.22
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: SC06
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 399725.0
+     Canvas Y: 451705.0
+     Area: 52.0740
+     Downstream: J08_conf
+
+     Discretization: None
+     File: CNprop_1986.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 73.299
+     Initial Abstraction: 18.505
+
+     Transform: SCS
+     Lag: 44.47
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: SC07
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 385835.0
+     Canvas Y: 453565.0
+     Area: 106.1982
+     Downstream: J09_conf
+
+     Discretization: None
+     File: CNprop_1986.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 70.316
+     Initial Abstraction: 21.445
+
+     Transform: SCS
+     Lag: 56.99
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: SC08
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 385895.0
+     Canvas Y: 453565.0
+     Area: 184.7466
+     Downstream: J08_sal
+
+     Discretization: None
+     File: CNprop_1986.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 72.158
+     Initial Abstraction: 19.601
+
+     Transform: SCS
+     Lag: 127.93
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Subbasin: SC09
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 370955.0
+     Canvas Y: 466015.0
+     Area: 130.9716
+     Downstream: J09_sal
+
+     Discretization: None
+     File: CNprop_1986.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 76.326
+     Initial Abstraction: 15.757
+
+     Transform: SCS
+     Lag: 115.72
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Junction: J03_conf
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 406955.0
+     Canvas Y: 446275.0
+     Downstream: R03
+End:
+
+Reach: R03
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 404955.0
+     Canvas Y: 448275.0
+     From Canvas X: 406955.0
+     From Canvas Y: 446275.0
+     Downstream: J03_sal
+
+     Route: Muskingum Cunge
+     Channel: Trapezoid
+     Length: 3642.8
+     Energy Slope: 0.02580
+     Mannings n: 0.045
+     Bottom Width: 17.4
+     Side Slope: 1.0
+     Initial Variable: Combined Inflow
+     Space-Time Method: Automatic DX and DT
+     Index Parameter Type: Index Flow
+     Index Flow: 226.6
+     Maximum Depth Iterations: 20
+     Maximum Route Step Iterations: 30
+     Channel Loss: None
+End:
+
+Junction: J03_sal
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 404955.0
+     Canvas Y: 448275.0
+     Downstream: J05_conf
+End:
+
+Junction: J05_conf
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 402155.0
+     Canvas Y: 449305.0
+     Downstream: R05
+End:
+
+Reach: R05
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 400155.0
+     Canvas Y: 451305.0
+     From Canvas X: 402155.0
+     From Canvas Y: 449305.0
+     Downstream: J05_sal
+
+     Route: Muskingum Cunge
+     Channel: Trapezoid
+     Length: 7559.0
+     Energy Slope: 0.02770
+     Mannings n: 0.045
+     Bottom Width: 23.3
+     Side Slope: 1.0
+     Initial Variable: Combined Inflow
+     Space-Time Method: Automatic DX and DT
+     Index Parameter Type: Index Flow
+     Index Flow: 387.1
+     Maximum Depth Iterations: 20
+     Maximum Route Step Iterations: 30
+     Channel Loss: None
+End:
+
+Junction: J05_sal
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 400155.0
+     Canvas Y: 451305.0
+     Downstream: J08_conf
+End:
+
+Junction: J08_conf
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 388295.0
+     Canvas Y: 451165.0
+     Downstream: R08
+End:
+
+Reach: R08
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 386295.0
+     Canvas Y: 453165.0
+     From Canvas X: 388295.0
+     From Canvas Y: 451165.0
+     Downstream: J08_sal
+
+     Route: Muskingum Cunge
+     Channel: Trapezoid
+     Length: 33655.7
+     Energy Slope: 0.01960
+     Mannings n: 0.045
+     Bottom Width: 32.8
+     Side Slope: 1.0
+     Initial Variable: Combined Inflow
+     Space-Time Method: Automatic DX and DT
+     Index Parameter Type: Index Flow
+     Index Flow: 645.4
+     Maximum Depth Iterations: 20
+     Maximum Route Step Iterations: 30
+     Channel Loss: None
+End:
+
+Junction: J08_sal
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 386295.0
+     Canvas Y: 453165.0
+     Downstream: J09_conf
+End:
+
+Junction: J09_conf
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 373355.0
+     Canvas Y: 463615.0
+     Downstream: R09
+End:
+
+Reach: R09
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 371355.0
+     Canvas Y: 465615.0
+     From Canvas X: 373355.0
+     From Canvas Y: 463615.0
+     Downstream: J09_sal
+
+     Route: Muskingum Cunge
+     Channel: Trapezoid
+     Length: 27651.1
+     Energy Slope: 0.01110
+     Mannings n: 0.045
+     Bottom Width: 40.1
+     Side Slope: 1.0
+     Initial Variable: Combined Inflow
+     Space-Time Method: Automatic DX and DT
+     Index Parameter Type: Index Flow
+     Index Flow: 1560.4
+     Maximum Depth Iterations: 20
+     Maximum Route Step Iterations: 30
+     Channel Loss: None
+End:
+
+Junction: J09_sal
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 371355.0
+     Canvas Y: 465615.0
+     Downstream: Salida
+End:
+
+Sink: Salida
+     Last Modified Date: 5 December 2026
+     Last Modified Time: 22:35:04
+     Canvas X: 369855.0
+     Canvas Y: 467115.0
+End:
+
+Basin Layer Properties:
+     Element Layer:
+          Name: Icons
+          Layer shown: Yes
+     End Layer:
+End:
+
+Basin Spatial Properties:
+End:
+
+Basin Schematic Properties:
+     Last View N: 467115.0
+     Last View S: 445495.0
+     Last View W: 369855.0
+     Last View E: 406955.0
+     Maximum View N: 467115.0
+     Maximum View S: 445495.0
+     Maximum View W: 369855.0
+     Maximum View E: 406955.0
+     Extent Method: Elements
+     Buffer: 0
+     Draw Icons: Yes
+     Draw Icon Labels: Name
+     Draw Map Objects: No
+     Draw Gridlines: No
+     Draw Flow Direction: No
+     Draw HillShade Layer: Yes
+     Draw Elevation Layer: Yes
+     Elevation Layer Color Palette: Gray Scale
+     Ignore Elevation Color Ramp Scale: No
+     Use Interpolated Color Ramp for Elevation Layer: Yes
+     Color Ramp Opacity Level for Elevation Layer: 33.0
+     Fix Element Locations: No
+     Fix Hydrologic Order: No
+End:

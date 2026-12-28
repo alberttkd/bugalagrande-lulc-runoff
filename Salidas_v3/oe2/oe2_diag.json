@@ -1,0 +1,32 @@
+{
+ "pixeles_cuenca": 794617,
+ "pixeles_soporte_comun": 742502,
+ "area_soporte_ha": 66825.18,
+ "pct_cuenca_excluida": 6.558505544180404,
+ "pct_excluida_por_nubes_v3": 6.558505544180404,
+ "agua_reasignada_px": {
+  "1986": 3314,
+  "2001": 9034,
+  "2025": 1150,
+  "2001arm": 19052,
+  "2025arm": 17204
+ },
+ "molusce_version": "5.3.0",
+ "molusce_unidad_area": "metre",
+ "dif_max_molusce_vs_numpy_px": {
+  "1986:2001": 0,
+  "2001:2025": 0,
+  "1986:2025": 0,
+  "2001arm:2025arm": 0,
+  "2001:2001arm": 0,
+  "2025:2025arm": 0
+ },
+ "duraciones_anios": {
+  "1986-2001": 15,
+  "2001-2025": 24,
+  "1986-2025": 39,
+  "2001arm-2025arm": 24,
+  "2001-2001arm": 0,
+  "2025-2025arm": 0
+ }
+}

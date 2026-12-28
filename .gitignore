@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+Descargas/
+Stacks_Corregidos/
+Salidas_v2/
+*.aux.xml
+*.npy

@@ -1,0 +1,4 @@
+﻿mapa,CN_cuenca,pct_Bosque,pct_Agua,pct_Páramo,pct_Pastos,pct_Urbano,pct_Cultivo,Qpico_Tr50_m3s,vol_Tr50_hm3,Qpico_Tr100_m3s,vol_Tr100_hm3,Q_distribuido_Tr100_mm,nubes_rellenadas_pct,d_CN_cuenca,d_CN_cuenca_pct,d_Qpico_Tr50_m3s,d_Qpico_Tr50_m3s_pct,d_Qpico_Tr100_m3s,d_Qpico_Tr100_m3s_pct,d_vol_Tr100_hm3,d_vol_Tr100_hm3_pct,d_Q_distribuido_Tr100_mm,d_Q_distribuido_Tr100_mm_pct,cambio_principal
+1986,75.344,61.089,0.686,5.843,30.472,0.077,1.832,3234.824,40.934,3848.585,47.134,66.882,4.494,,,,,,,,,,,
+2025,74.69,70.573,0.442,5.535,20.824,0.173,2.453,3145.744,39.94,3760.479,46.077,65.342,3.206,-0.654,-0.868,-89.08,-2.754,-88.106,-2.289,-1.057,-2.243,-1.54,-2.303,Pastos → Bosque
+2025arm,75.223,62.564,0.475,5.737,28.575,0.087,2.563,3211.158,40.811,3826.635,46.994,66.676,5.153,-0.121,-0.16,-23.666,-0.732,-21.95,-0.57,-0.14,-0.296,-0.206,-0.308,Pastos → Bosque
