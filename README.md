@@ -103,5 +103,13 @@ Documental de tres minutos sobre este trabajo:
 - MapBiomas Colombia, colección 2 (CC BY-SA 4.0).
 - Vías: © colaboradores de OpenStreetMap (ODbL).
 
-**Autor:** Albert Johan Herrera Sánchez. Todavía no se ha asignado una licencia al código ni a los resultados: todos los
-derechos reservados, salvo lo indicado para los datos de terceros.
+## Licencia
+
+- **Código** (`Scripts/`, `GEE/`): [MIT](LICENSE).
+- **Mapas, tablas, muestras, figuras, informes y proyecto HEC-HMS** de elaboración propia:
+  [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Al reutilizarlos, cita al autor y este repositorio.
+- **Datos de terceros:** conservan sus propias licencias, indicadas arriba, y no quedan cubiertos por las anteriores. En
+  particular, las comparaciones con MapBiomas (`*MapBiomas*`, `*mapbiomas*.csv`) dependen de datos CC BY-SA 4.0, y las
+  salidas de `Salidas_v3/oe2/modelado_vias/`, de datos de OpenStreetMap (ODbL).
+
+**Autor:** Albert Johan Herrera Sánchez.
